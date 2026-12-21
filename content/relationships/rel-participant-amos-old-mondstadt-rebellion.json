@@ -1,0 +1,93 @@
+{
+  "id": "rel-participant-amos-old-mondstadt-rebellion",
+  "kind": "relationship",
+  "encyclopediaId": "teyvat",
+  "name": {
+    "en": "Participant in",
+    "ru": "Участник события"
+  },
+  "relationshipType": {
+    "en": "Participant in",
+    "ru": "Участник события"
+  },
+  "description": {
+    "en": "Amos → Rebellion against Decarabian: Participant in.",
+    "ru": "Амос → Восстание против Декарабиана: Участник события."
+  },
+  "alternativeNames": [],
+  "sources": [
+    "src-venti-character-stories",
+    "src-venti-story-quest",
+    "src-amos-bow"
+  ],
+  "demo": false,
+  "citationNeeded": true,
+  "evidenceStatus": "approximate",
+  "reviewStatus": "needs-review",
+  "relatedEntities": [],
+  "createdInVersion": "v-regional-pack-1",
+  "lastModifiedInVersion": "v-regional-pack-1",
+  "lastReviewedInVersion": "v-regional-pack-1",
+  "introducedInVersion": "v-regional-pack-1",
+  "sourceEntity": {
+    "id": "amos",
+    "type": "character"
+  },
+  "targetEntity": {
+    "id": "old-mondstadt-rebellion",
+    "type": "event"
+  },
+  "category": "historical",
+  "categoryLabel": {
+    "en": "Historical associations",
+    "ru": "Исторические связи"
+  },
+  "typeId": "participant",
+  "direction": "directed",
+  "inverseTypeId": "has-participant",
+  "inverseRelationshipType": {
+    "en": "Has participant",
+    "ru": "Участник"
+  },
+  "relationshipStatus": "unknown",
+  "periodIds": [
+    "era-archon-war"
+  ],
+  "relatedEventIds": [
+    "old-mondstadt-rebellion"
+  ],
+  "citations": [
+    {
+      "sourceId": "src-venti-character-stories",
+      "role": "context"
+    },
+    {
+      "sourceId": "src-venti-story-quest",
+      "role": "context"
+    },
+    {
+      "sourceId": "src-amos-bow",
+      "role": "context"
+    }
+  ],
+  "contextualNotes": {
+    "en": "Materialized from the existing old-mondstadt-rebellion.participants field. This is a documented archive association, pending primary-source review; no duration or stronger certainty is inferred.",
+    "ru": "Выделено из существующего поля old-mondstadt-rebellion.participants. Это зафиксированная связь архива, ожидающая сверки с первоисточником; длительность и более высокая уверенность не выводятся."
+  },
+  "derivation": {
+    "recordId": "old-mondstadt-rebellion",
+    "field": "participants"
+  },
+  "provenance": {
+    "pack": "teyvat_regions_lore_pack.md",
+    "sections": [
+      "1.4"
+    ],
+    "verification": "pack-only",
+    "localization": "editorial-translation",
+    "notes": {
+      "en": "Research-pack summary; not independently checked against primary game text. Russian text is an editorial translation; official localization and exact source locators require review.",
+      "ru": "Сводка исследовательского пакета без независимой сверки с игровым текстом. Русский текст — редакторский перевод; официальная локализация и точные фрагменты источников требуют проверки."
+    }
+  }
+}

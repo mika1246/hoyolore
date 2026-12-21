@@ -1,0 +1,81 @@
+{
+  "id": "rel-cited-for-event-src-venti-character-stories-foundation-modern-mondstadt",
+  "kind": "relationship",
+  "encyclopediaId": "teyvat",
+  "name": {
+    "en": "Cited in the archive for",
+    "ru": "Указан в архиве как источник для"
+  },
+  "relationshipType": {
+    "en": "Cited in the archive for",
+    "ru": "Указан в архиве как источник для"
+  },
+  "description": {
+    "en": "Venti Character Stories / Voice-Overs → Foundation of modern Mondstadt: Cited in the archive for.",
+    "ru": "Истории и реплики Венти → Основание современного Мондштадта: Указан в архиве как источник для."
+  },
+  "alternativeNames": [],
+  "sources": [
+    "src-venti-character-stories"
+  ],
+  "demo": false,
+  "citationNeeded": true,
+  "evidenceStatus": "strongly-implied",
+  "reviewStatus": "needs-review",
+  "relatedEntities": [],
+  "createdInVersion": "v-regional-pack-1",
+  "lastModifiedInVersion": "v-regional-pack-1",
+  "lastReviewedInVersion": "v-regional-pack-1",
+  "introducedInVersion": "v-regional-pack-1",
+  "sourceEntity": {
+    "id": "src-venti-character-stories",
+    "type": "source"
+  },
+  "targetEntity": {
+    "id": "foundation-modern-mondstadt",
+    "type": "event"
+  },
+  "category": "evidence",
+  "categoryLabel": {
+    "en": "Sources & accounts",
+    "ru": "Источники и свидетельства"
+  },
+  "typeId": "cited-for-event",
+  "direction": "directed",
+  "inverseTypeId": "cites-source",
+  "inverseRelationshipType": {
+    "en": "Cites source",
+    "ru": "Ссылается на источник"
+  },
+  "relationshipStatus": "unknown",
+  "periodIds": [],
+  "relatedEventIds": [
+    "foundation-modern-mondstadt"
+  ],
+  "citations": [
+    {
+      "sourceId": "src-venti-character-stories",
+      "role": "context"
+    }
+  ],
+  "contextualNotes": {
+    "en": "Materialized from the existing foundation-modern-mondstadt.sources field. This is a documented archive association, pending primary-source review; no duration or stronger certainty is inferred.",
+    "ru": "Выделено из существующего поля foundation-modern-mondstadt.sources. Это зафиксированная связь архива, ожидающая сверки с первоисточником; длительность и более высокая уверенность не выводятся."
+  },
+  "derivation": {
+    "recordId": "foundation-modern-mondstadt",
+    "field": "sources"
+  },
+  "provenance": {
+    "pack": "teyvat_regions_lore_pack.md",
+    "sections": [
+      "1.5"
+    ],
+    "verification": "pack-only",
+    "localization": "editorial-translation",
+    "notes": {
+      "en": "Research-pack summary; not independently checked against primary game text. Russian text is an editorial translation; official localization and exact source locators require review.",
+      "ru": "Сводка исследовательского пакета без независимой сверки с игровым текстом. Русский текст — редакторский перевод; официальная локализация и точные фрагменты источников требуют проверки."
+    }
+  }
+}

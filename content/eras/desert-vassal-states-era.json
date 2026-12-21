@@ -1,0 +1,45 @@
+{
+  "id": "desert-vassal-states-era",
+  "kind": "era",
+  "encyclopediaId": "teyvat",
+  "name": {
+    "en": "Desert successor city-states",
+    "ru": "Преемственные города-государства пустыни"
+  },
+  "description": {
+    "en": "Human-led states emerged after Deshret’s civilization fragmented. Their individual timelines are not reduced to one absolute interval.",
+    "ru": "После распада цивилизации Дешрета возникли человеческие государства. Их отдельные хронологии не сводятся к одному абсолютному интервалу."
+  },
+  "alternativeNames": [],
+  "sources": [
+    "src-dirge-of-bilqis",
+    "src-lay-of-al-ahmar"
+  ],
+  "demo": false,
+  "citationNeeded": true,
+  "evidenceStatus": "approximate",
+  "relatedEntities": [],
+  "createdInVersion": "v-regional-pack-1",
+  "lastModifiedInVersion": "v-regional-pack-1",
+  "lastReviewedInVersion": "v-regional-pack-1",
+  "reviewStatus": "needs-review",
+  "provenance": {
+    "pack": "teyvat_regions_lore_pack.md",
+    "sections": [
+      "4.8"
+    ],
+    "verification": "pack-only",
+    "localization": "editorial-translation",
+    "notes": {
+      "en": "Research-pack summary; not independently checked against primary game text. Russian text is an editorial translation; official localization and exact source locators require review.",
+      "ru": "Сводка исследовательского пакета без независимой сверки с игровым текстом. Русский текст — редакторский перевод; официальная локализация и точные фрагменты источников требуют проверки."
+    }
+  },
+  "start": {
+    "type": "relative",
+    "after": "deshret-forbidden-knowledge-crisis"
+  },
+  "end": {
+    "type": "unknown"
+  }
+}

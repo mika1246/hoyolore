@@ -39,5 +39,39 @@
       "en": "Imported from the supplied research pack, not independently checked against game transcripts. Russian labels are editorial translations unless supplied by the pack or already established in this archive; exact official localization and game version require review.",
       "ru": "Импортировано из предоставленного исследовательского пакета; сверка с игровыми текстами не выполнена. Русские названия — редакторский перевод, кроме приведённых в пакете или уже принятых в архиве; официальную локализацию и версию игры нужно проверить."
     }
-  }
+  },
+  "encyclopediaId": "teyvat",
+  "sourceEntity": {
+    "id": "makoto",
+    "type": "character"
+  },
+  "targetEntity": {
+    "id": "ei",
+    "type": "character"
+  },
+  "category": "family",
+  "categoryLabel": {
+    "en": "Family & ancestry",
+    "ru": "Семья и происхождение"
+  },
+  "typeId": "twin-and-archon-succession",
+  "direction": "directed",
+  "relationshipStatus": "unknown",
+  "periodIds": [],
+  "relatedEventIds": [],
+  "citations": [
+    {
+      "sourceId": "src-raiden-shogun-story-quest-act2",
+      "role": "context"
+    }
+  ],
+  "contextualNotes": {
+    "en": "Existing evidence classification is preserved. Source passages and relationship duration require review unless explicitly documented.",
+    "ru": "Существующая оценка доказательств сохранена. Фрагменты источников и длительность связи требуют проверки, если они явно не установлены."
+  },
+  "inverseRelationshipType": {
+    "en": "Twin / successor to the original Electro Archon",
+    "ru": "Близнец / преемница изначального Архонта Электро"
+  },
+  "inverseTypeId": "inverse-twin-and-archon-succession"
 }

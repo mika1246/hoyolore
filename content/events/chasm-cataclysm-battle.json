@@ -1,0 +1,58 @@
+{
+  "id": "chasm-cataclysm-battle",
+  "kind": "event",
+  "encyclopediaId": "teyvat",
+  "name": {
+    "en": "Cataclysm battle in the Chasm",
+    "ru": "Битва Катаклизма в Разломе"
+  },
+  "description": {
+    "en": "Liyue forces fought Abyssal monsters in the Chasm. Bosacius’ final known conflict belongs to this account; his precise fate and chronology require source review.",
+    "ru": "Силы Ли Юэ сражались с чудовищами Бездны в Разломе. Последний известный конфликт Босациуса относится к этому рассказу; точная судьба и хронология требуют проверки."
+  },
+  "alternativeNames": [],
+  "sources": [
+    "src-perilous-trail"
+  ],
+  "demo": false,
+  "citationNeeded": true,
+  "evidenceStatus": "strongly-implied",
+  "relatedEntities": [],
+  "createdInVersion": "v-regional-pack-1",
+  "lastModifiedInVersion": "v-regional-pack-1",
+  "lastReviewedInVersion": "v-regional-pack-1",
+  "reviewStatus": "needs-review",
+  "provenance": {
+    "pack": "teyvat_regions_lore_pack.md",
+    "sections": [
+      "2.13"
+    ],
+    "verification": "pack-only",
+    "localization": "editorial-translation",
+    "notes": {
+      "en": "Research-pack summary; not independently checked against primary game text. Russian text is an editorial translation; official localization and exact source locators require review.",
+      "ru": "Сводка исследовательского пакета без независимой сверки с игровым текстом. Русский текст — редакторский перевод; официальная локализация и точные фрагменты источников требуют проверки."
+    }
+  },
+  "date": {
+    "type": "relative",
+    "during": "cataclysm"
+  },
+  "regions": [
+    "liyue"
+  ],
+  "locations": [
+    "the-chasm"
+  ],
+  "participants": [
+    "bosacius"
+  ],
+  "relatedTerms": [],
+  "summary": {
+    "en": "Liyue forces fought Abyssal monsters in the Chasm. Bosacius’ final known conflict belongs to this account; his precise fate and chronology require source review.",
+    "ru": "Силы Ли Юэ сражались с чудовищами Бездны в Разломе. Последний известный конфликт Босациуса относится к этому рассказу; точная судьба и хронология требуют проверки."
+  },
+  "eventType": "regional-history",
+  "era": "era-cataclysm",
+  "parentEvent": "cataclysm"
+}

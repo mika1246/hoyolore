@@ -1,0 +1,47 @@
+{
+  "id": "claim-guizhong-death-cause",
+  "kind": "claim",
+  "encyclopediaId": "teyvat",
+  "name": {
+    "en": "The attacker or exact cause of Guizhong’s death is unresolved in the supplied research.",
+    "ru": "Виновник или точная причина гибели Гуй Чжун не установлены в предоставленном исследовании."
+  },
+  "description": {
+    "en": "The attacker or exact cause of Guizhong’s death is unresolved in the supplied research.",
+    "ru": "Виновник или точная причина гибели Гуй Чжун не установлены в предоставленном исследовании."
+  },
+  "alternativeNames": [],
+  "sources": [
+    "src-memory-of-dust"
+  ],
+  "demo": false,
+  "citationNeeded": true,
+  "evidenceStatus": "disputed",
+  "relatedEntities": [],
+  "createdInVersion": "v-regional-pack-1",
+  "lastModifiedInVersion": "v-regional-pack-1",
+  "lastReviewedInVersion": "v-regional-pack-1",
+  "reviewStatus": "needs-review",
+  "provenance": {
+    "pack": "teyvat_regions_lore_pack.md",
+    "sections": [
+      "2.5"
+    ],
+    "verification": "pack-only",
+    "localization": "editorial-translation",
+    "notes": {
+      "en": "Research-pack summary; not independently checked against primary game text. Russian text is an editorial translation; official localization and exact source locators require review.",
+      "ru": "Сводка исследовательского пакета без независимой сверки с игровым текстом. Русский текст — редакторский перевод; официальная локализация и точные фрагменты источников требуют проверки."
+    }
+  },
+  "subject": {
+    "type": "character",
+    "id": "guizhong"
+  },
+  "statement": {
+    "en": "The attacker or exact cause of Guizhong’s death is unresolved in the supplied research.",
+    "ru": "Виновник или точная причина гибели Гуй Чжун не установлены в предоставленном исследовании."
+  },
+  "introducedInVersion": "v-regional-pack-1",
+  "status": "disputed"
+}

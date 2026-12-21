@@ -35,5 +35,6 @@
   },
   "region": "sumeru",
   "locationType": "historical-site",
-  "historicalStatus": "unknown"
+  "historicalStatus": "unknown",
+  "encyclopediaId": "teyvat"
 }

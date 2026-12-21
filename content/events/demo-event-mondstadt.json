@@ -40,5 +40,6 @@
     "ru": "Пример связи исторического фрагмента с людьми и местом."
   },
   "era": "demo-era",
-  "eventType": "research"
+  "eventType": "research",
+  "encyclopediaId": "teyvat"
 }

@@ -1,0 +1,79 @@
+{
+  "id": "rukkhadevata-nabu-cooperation",
+  "kind": "relationship",
+  "encyclopediaId": "teyvat",
+  "name": {
+    "en": "Cooperation among Sumeru’s God-Kings",
+    "ru": "Сотрудничество богов Сумеру"
+  },
+  "description": {
+    "en": "The pack describes a period of cooperation before their paths diverged; no romantic interpretation is asserted.",
+    "ru": "Пакет описывает период сотрудничества до расхождения путей; романтическая интерпретация не утверждается."
+  },
+  "alternativeNames": [],
+  "sources": [
+    "src-flower-of-paradise-lost",
+    "src-lay-of-al-ahmar"
+  ],
+  "demo": false,
+  "citationNeeded": true,
+  "evidenceStatus": "strongly-implied",
+  "relatedEntities": [],
+  "createdInVersion": "v-regional-pack-1",
+  "lastModifiedInVersion": "v-regional-pack-1",
+  "lastReviewedInVersion": "v-regional-pack-1",
+  "reviewStatus": "needs-review",
+  "provenance": {
+    "pack": "teyvat_regions_lore_pack.md",
+    "sections": [
+      "4.3"
+    ],
+    "verification": "pack-only",
+    "localization": "editorial-translation",
+    "notes": {
+      "en": "Research-pack summary; not independently checked against primary game text. Russian text is an editorial translation; official localization and exact source locators require review.",
+      "ru": "Сводка исследовательского пакета без независимой сверки с игровым текстом. Русский текст — редакторский перевод; официальная локализация и точные фрагменты источников требуют проверки."
+    }
+  },
+  "sourceEntity": {
+    "type": "character",
+    "id": "greater-lord-rukkhadevata"
+  },
+  "targetEntity": {
+    "type": "character",
+    "id": "nabu-malikata"
+  },
+  "relationshipType": {
+    "en": "Cooperation / alliance",
+    "ru": "Сотрудничество / союз"
+  },
+  "introducedInVersion": "v-regional-pack-1",
+  "category": "alliance",
+  "categoryLabel": {
+    "en": "Alliance",
+    "ru": "Союз"
+  },
+  "typeId": "cooperation",
+  "direction": "symmetric",
+  "relationshipStatus": "unknown",
+  "periodIds": [],
+  "relatedEventIds": [],
+  "citations": [
+    {
+      "sourceId": "src-flower-of-paradise-lost",
+      "role": "context"
+    },
+    {
+      "sourceId": "src-lay-of-al-ahmar",
+      "role": "context"
+    }
+  ],
+  "contextualNotes": {
+    "en": "Existing evidence classification is preserved. Source passages and relationship duration require review unless explicitly documented.",
+    "ru": "Существующая оценка доказательств сохранена. Фрагменты источников и длительность связи требуют проверки, если они явно не установлены."
+  },
+  "inverseRelationshipType": {
+    "en": "Cooperation / alliance",
+    "ru": "Сотрудничество / союз"
+  }
+}

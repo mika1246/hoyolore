@@ -1,0 +1,56 @@
+{
+  "id": "kitsune-saiguu",
+  "kind": "character",
+  "encyclopediaId": "teyvat",
+  "name": {
+    "en": "Kitsune Saiguu",
+    "ru": "Кицунэ Сайгу"
+  },
+  "description": {
+    "en": "A figure of Narukami religious history lost during the Cataclysm while confronting Abyssal darkness. Later rituals preserve her memory and essence.",
+    "ru": "Фигура религиозной истории Наруками, утраченная во время Катаклизма при противостоянии тьме Бездны. Позднейшие ритуалы сохраняют её память и сущность."
+  },
+  "alternativeNames": [],
+  "sources": [
+    "src-hakushin-kitsune-saiguu-texts"
+  ],
+  "demo": false,
+  "citationNeeded": true,
+  "evidenceStatus": "strongly-implied",
+  "relatedEntities": [],
+  "createdInVersion": "v-regional-pack-1",
+  "lastModifiedInVersion": "v-regional-pack-1",
+  "lastReviewedInVersion": "v-regional-pack-1",
+  "reviewStatus": "needs-review",
+  "provenance": {
+    "pack": "teyvat_regions_lore_pack.md",
+    "sections": [
+      "3.7"
+    ],
+    "verification": "pack-only",
+    "localization": "editorial-translation",
+    "notes": {
+      "en": "Research-pack summary; not independently checked against primary game text. Russian text is an editorial translation; official localization and exact source locators require review.",
+      "ru": "Сводка исследовательского пакета без независимой сверки с игровым текстом. Русский текст — редакторский перевод; официальная локализация и точные фрагменты источников требуют проверки."
+    }
+  },
+  "region": "inazuma",
+  "titles": [],
+  "affiliations": [],
+  "species": {
+    "en": "Not classified in this import",
+    "ru": "Не классифицировано в этом импорте"
+  },
+  "status": {
+    "en": "Historical record; details need review",
+    "ru": "Историческая запись; детали требуют проверки"
+  },
+  "category": "historical-figure",
+  "eras": [],
+  "biography": {
+    "en": "A figure of Narukami religious history lost during the Cataclysm while confronting Abyssal darkness. Later rituals preserve her memory and essence.",
+    "ru": "Фигура религиозной истории Наруками, утраченная во время Катаклизма при противостоянии тьме Бездны. Позднейшие ритуалы сохраняют её память и сущность."
+  },
+  "relatedLocations": [],
+  "relatedTerms": []
+}

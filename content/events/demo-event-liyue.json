@@ -39,5 +39,6 @@
     "ru": "Пример неопределённой истории поселения."
   },
   "era": "demo-era",
-  "eventType": "research"
+  "eventType": "research",
+  "encyclopediaId": "teyvat"
 }

@@ -1,0 +1,86 @@
+{
+  "id": "rel-participant-orobashi-foundation-watatsumi",
+  "kind": "relationship",
+  "encyclopediaId": "teyvat",
+  "name": {
+    "en": "Participant in",
+    "ru": "Участник события"
+  },
+  "relationshipType": {
+    "en": "Participant in",
+    "ru": "Участник события"
+  },
+  "description": {
+    "en": "Orobashi no Mikoto → Foundation of Watatsumi: Participant in.",
+    "ru": "Оробаси но Микото → Основание Ватацуми: Участник события."
+  },
+  "alternativeNames": [],
+  "sources": [
+    "src-sangonomiya-chronicles",
+    "src-enkanomiya-world-quests"
+  ],
+  "demo": false,
+  "citationNeeded": true,
+  "evidenceStatus": "approximate",
+  "reviewStatus": "needs-review",
+  "relatedEntities": [],
+  "createdInVersion": "v-regional-pack-1",
+  "lastModifiedInVersion": "v-regional-pack-1",
+  "lastReviewedInVersion": "v-regional-pack-1",
+  "introducedInVersion": "v-regional-pack-1",
+  "sourceEntity": {
+    "id": "orobashi",
+    "type": "character"
+  },
+  "targetEntity": {
+    "id": "foundation-watatsumi",
+    "type": "event"
+  },
+  "category": "historical",
+  "categoryLabel": {
+    "en": "Historical associations",
+    "ru": "Исторические связи"
+  },
+  "typeId": "participant",
+  "direction": "directed",
+  "inverseTypeId": "has-participant",
+  "inverseRelationshipType": {
+    "en": "Has participant",
+    "ru": "Участник"
+  },
+  "relationshipStatus": "unknown",
+  "periodIds": [],
+  "relatedEventIds": [
+    "foundation-watatsumi"
+  ],
+  "citations": [
+    {
+      "sourceId": "src-sangonomiya-chronicles",
+      "role": "context"
+    },
+    {
+      "sourceId": "src-enkanomiya-world-quests",
+      "role": "context"
+    }
+  ],
+  "contextualNotes": {
+    "en": "Materialized from the existing foundation-watatsumi.participants field. This is a documented archive association, pending primary-source review; no duration or stronger certainty is inferred.",
+    "ru": "Выделено из существующего поля foundation-watatsumi.participants. Это зафиксированная связь архива, ожидающая сверки с первоисточником; длительность и более высокая уверенность не выводятся."
+  },
+  "derivation": {
+    "recordId": "foundation-watatsumi",
+    "field": "participants"
+  },
+  "provenance": {
+    "pack": "teyvat_regions_lore_pack.md",
+    "sections": [
+      "3.4"
+    ],
+    "verification": "pack-only",
+    "localization": "editorial-translation",
+    "notes": {
+      "en": "Research-pack summary; not independently checked against primary game text. Russian text is an editorial translation; official localization and exact source locators require review.",
+      "ru": "Сводка исследовательского пакета без независимой сверки с игровым текстом. Русский текст — редакторский перевод; официальная локализация и точные фрагменты источников требуют проверки."
+    }
+  }
+}

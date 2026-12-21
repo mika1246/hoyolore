@@ -1,0 +1,38 @@
+{
+  "id": "v-regional-pack-1",
+  "kind": "version",
+  "encyclopediaId": "teyvat",
+  "name": {
+    "en": "Regional research — Mondstadt and Liyue",
+    "ru": "Региональное исследование — Мондштадт и Ли Юэ"
+  },
+  "description": {
+    "en": "Administrative import batch, not a game release.",
+    "ru": "Служебный пакет импорта, не игровой выпуск."
+  },
+  "alternativeNames": [],
+  "sources": [],
+  "demo": false,
+  "citationNeeded": false,
+  "evidenceStatus": "approximate",
+  "relatedEntities": [],
+  "createdInVersion": "v-regional-pack-1",
+  "lastModifiedInVersion": "v-regional-pack-1",
+  "lastReviewedInVersion": "v-regional-pack-1",
+  "reviewStatus": "needs-review",
+  "provenance": {
+    "pack": "teyvat_regions_lore_pack.md",
+    "sections": [
+      "administrative"
+    ],
+    "verification": "pack-only",
+    "localization": "editorial-translation",
+    "notes": {
+      "en": "Research-pack summary; not independently checked against primary game text. Russian text is an editorial translation; official localization and exact source locators require review.",
+      "ru": "Сводка исследовательского пакета без независимой сверки с игровым текстом. Русский текст — редакторский перевод; официальная локализация и точные фрагменты источников требуют проверки."
+    }
+  },
+  "version": "regional-pack-1",
+  "order": 110,
+  "status": "research-batch"
+}

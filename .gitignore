@@ -41,5 +41,9 @@ next-env.d.ts
 /outputs/
 /work/
 
-/build/
+/build/*
 *.tsbuildinfo
+!.env.example
+!build/sites-vite-plugin.ts
+/test-results/
+/playwright-report/

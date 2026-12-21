@@ -1,0 +1,88 @@
+{
+  "id": "rel-associated-location-nod-krai-cataclysm-nod-krai",
+  "kind": "relationship",
+  "encyclopediaId": "teyvat",
+  "name": {
+    "en": "Associated location",
+    "ru": "Связанное место"
+  },
+  "relationshipType": {
+    "en": "Associated location",
+    "ru": "Связанное место"
+  },
+  "description": {
+    "en": "Cataclysm in Nod-Krai → Nod-Krai: Associated location.",
+    "ru": "Катаклизм в Нод-Крае → Нод-Край: Связанное место."
+  },
+  "alternativeNames": [],
+  "sources": [
+    "src-song-of-welkin-moon",
+    "src-nod-krai-world-quests"
+  ],
+  "demo": false,
+  "citationNeeded": true,
+  "evidenceStatus": "approximate",
+  "reviewStatus": "needs-review",
+  "relatedEntities": [],
+  "createdInVersion": "v-regional-pack-1",
+  "lastModifiedInVersion": "v-regional-pack-1",
+  "lastReviewedInVersion": "v-regional-pack-1",
+  "introducedInVersion": "v-regional-pack-1",
+  "sourceEntity": {
+    "id": "nod-krai-cataclysm",
+    "type": "event"
+  },
+  "targetEntity": {
+    "id": "nod-krai",
+    "type": "location"
+  },
+  "category": "geography",
+  "categoryLabel": {
+    "en": "Places & geography",
+    "ru": "Места и география"
+  },
+  "typeId": "associated-location",
+  "direction": "directed",
+  "inverseTypeId": "associated-event",
+  "inverseRelationshipType": {
+    "en": "Associated historical event",
+    "ru": "Связанное историческое событие"
+  },
+  "relationshipStatus": "unknown",
+  "periodIds": [
+    "era-cataclysm"
+  ],
+  "relatedEventIds": [
+    "nod-krai-cataclysm"
+  ],
+  "citations": [
+    {
+      "sourceId": "src-song-of-welkin-moon",
+      "role": "context"
+    },
+    {
+      "sourceId": "src-nod-krai-world-quests",
+      "role": "context"
+    }
+  ],
+  "contextualNotes": {
+    "en": "Materialized from the existing nod-krai-cataclysm.locations field. This is a documented archive association, pending primary-source review; no duration or stronger certainty is inferred.",
+    "ru": "Выделено из существующего поля nod-krai-cataclysm.locations. Это зафиксированная связь архива, ожидающая сверки с первоисточником; длительность и более высокая уверенность не выводятся."
+  },
+  "derivation": {
+    "recordId": "nod-krai-cataclysm",
+    "field": "locations"
+  },
+  "provenance": {
+    "pack": "teyvat_regions_lore_pack.md",
+    "sections": [
+      "7.6"
+    ],
+    "verification": "pack-only",
+    "localization": "editorial-translation",
+    "notes": {
+      "en": "Research-pack summary; not independently checked against primary game text. Russian text is an editorial translation; official localization and exact source locators require review.",
+      "ru": "Сводка исследовательского пакета без независимой сверки с игровым текстом. Русский текст — редакторский перевод; официальная локализация и точные фрагменты источников требуют проверки."
+    }
+  }
+}

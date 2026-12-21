@@ -40,5 +40,6 @@
     "ru": "Полное соотношение Селестии и Небесного Порядка не установлено; записи остаются раздельными."
   },
   "introducedInVersion": "v-research-pack-1",
-  "status": "disputed"
+  "status": "disputed",
+  "encyclopediaId": "teyvat"
 }

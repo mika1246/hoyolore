@@ -1,0 +1,83 @@
+{
+  "id": "rel-associated-location-osial-modern-return-guyun-stone-forest",
+  "kind": "relationship",
+  "encyclopediaId": "teyvat",
+  "name": {
+    "en": "Associated location",
+    "ru": "Связанное место"
+  },
+  "relationshipType": {
+    "en": "Associated location",
+    "ru": "Связанное место"
+  },
+  "description": {
+    "en": "Osial’s modern return → Guyun Stone Forest: Associated location.",
+    "ru": "Современное возвращение Осиала → Каменный лес Гуюнь: Связанное место."
+  },
+  "alternativeNames": [],
+  "sources": [
+    "src-liyue-archon-quest"
+  ],
+  "demo": false,
+  "citationNeeded": true,
+  "evidenceStatus": "strongly-implied",
+  "reviewStatus": "needs-review",
+  "relatedEntities": [],
+  "createdInVersion": "v-regional-pack-1",
+  "lastModifiedInVersion": "v-regional-pack-1",
+  "lastReviewedInVersion": "v-regional-pack-1",
+  "introducedInVersion": "v-regional-pack-1",
+  "sourceEntity": {
+    "id": "osial-modern-return",
+    "type": "event"
+  },
+  "targetEntity": {
+    "id": "guyun-stone-forest",
+    "type": "location"
+  },
+  "category": "geography",
+  "categoryLabel": {
+    "en": "Places & geography",
+    "ru": "Места и география"
+  },
+  "typeId": "associated-location",
+  "direction": "directed",
+  "inverseTypeId": "associated-event",
+  "inverseRelationshipType": {
+    "en": "Associated historical event",
+    "ru": "Связанное историческое событие"
+  },
+  "relationshipStatus": "unknown",
+  "periodIds": [
+    "era-travelers-journey"
+  ],
+  "relatedEventIds": [
+    "osial-modern-return"
+  ],
+  "citations": [
+    {
+      "sourceId": "src-liyue-archon-quest",
+      "role": "context"
+    }
+  ],
+  "contextualNotes": {
+    "en": "Materialized from the existing osial-modern-return.locations field. This is a documented archive association, pending primary-source review; no duration or stronger certainty is inferred.",
+    "ru": "Выделено из существующего поля osial-modern-return.locations. Это зафиксированная связь архива, ожидающая сверки с первоисточником; длительность и более высокая уверенность не выводятся."
+  },
+  "derivation": {
+    "recordId": "osial-modern-return",
+    "field": "locations"
+  },
+  "provenance": {
+    "pack": "teyvat_regions_lore_pack.md",
+    "sections": [
+      "2.10"
+    ],
+    "verification": "pack-only",
+    "localization": "editorial-translation",
+    "notes": {
+      "en": "Research-pack summary; not independently checked against primary game text. Russian text is an editorial translation; official localization and exact source locators require review.",
+      "ru": "Сводка исследовательского пакета без независимой сверки с игровым текстом. Русский текст — редакторский перевод; официальная локализация и точные фрагменты источников требуют проверки."
+    }
+  }
+}

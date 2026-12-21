@@ -33,5 +33,6 @@
     "en": "A relative date without an invented numeric position.",
     "ru": "Относительная дата без выдуманной числовой позиции."
   },
-  "eventType": "research"
+  "eventType": "research",
+  "encyclopediaId": "teyvat"
 }

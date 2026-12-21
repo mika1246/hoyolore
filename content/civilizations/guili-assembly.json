@@ -1,0 +1,44 @@
+{
+  "id": "guili-assembly",
+  "kind": "civilization",
+  "encyclopediaId": "teyvat",
+  "name": {
+    "en": "Guili Assembly",
+    "ru": "Собрание Гуйли"
+  },
+  "description": {
+    "en": "A civilization associated with Guizhong, Morax, Marchosius and adepti. Sources disagree over whether Morax or Guizhong arrived first; the attacker responsible for Guizhong’s death is unresolved.",
+    "ru": "Цивилизация, связанная с Гуй Чжун, Мораксом, Маркосиусом и Адептами. Источники расходятся в порядке прибытия Моракса и Гуй Чжун; виновник гибели Гуй Чжун не установлен."
+  },
+  "alternativeNames": [],
+  "sources": [
+    "src-stone-tablet-compilations",
+    "src-treasure-lost-treasure-found"
+  ],
+  "demo": false,
+  "citationNeeded": true,
+  "evidenceStatus": "strongly-implied",
+  "relatedEntities": [],
+  "createdInVersion": "v-regional-pack-1",
+  "lastModifiedInVersion": "v-regional-pack-1",
+  "lastReviewedInVersion": "v-regional-pack-1",
+  "reviewStatus": "needs-review",
+  "provenance": {
+    "pack": "teyvat_regions_lore_pack.md",
+    "sections": [
+      "2.4"
+    ],
+    "verification": "pack-only",
+    "localization": "editorial-translation",
+    "notes": {
+      "en": "Research-pack summary; not independently checked against primary game text. Russian text is an editorial translation; official localization and exact source locators require review.",
+      "ru": "Сводка исследовательского пакета без независимой сверки с игровым текстом. Русский текст — редакторский перевод; официальная локализация и точные фрагменты источников требуют проверки."
+    }
+  },
+  "region": "liyue",
+  "memberIds": [
+    "guizhong",
+    "zhongli",
+    "marchosius"
+  ]
+}

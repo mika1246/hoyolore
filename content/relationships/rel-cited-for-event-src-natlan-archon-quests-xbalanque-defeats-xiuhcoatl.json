@@ -1,0 +1,86 @@
+{
+  "id": "rel-cited-for-event-src-natlan-archon-quests-xbalanque-defeats-xiuhcoatl",
+  "kind": "relationship",
+  "encyclopediaId": "teyvat",
+  "name": {
+    "en": "Cited in the archive for",
+    "ru": "Указан в архиве как источник для"
+  },
+  "relationshipType": {
+    "en": "Cited in the archive for",
+    "ru": "Указан в архиве как источник для"
+  },
+  "description": {
+    "en": "Natlan Archon Quests → Xbalanque defeats Xiuhcoatl: Cited in the archive for.",
+    "ru": "Natlan Archon Quests → Победа Шбаланке над Шиукоатлем: Указан в архиве как источник для."
+  },
+  "alternativeNames": [],
+  "sources": [
+    "src-natlan-archon-quests",
+    "src-natlan-dragon-history"
+  ],
+  "demo": false,
+  "citationNeeded": true,
+  "evidenceStatus": "approximate",
+  "reviewStatus": "needs-review",
+  "relatedEntities": [],
+  "createdInVersion": "v-regional-pack-1",
+  "lastModifiedInVersion": "v-regional-pack-1",
+  "lastReviewedInVersion": "v-regional-pack-1",
+  "introducedInVersion": "v-regional-pack-1",
+  "sourceEntity": {
+    "id": "src-natlan-archon-quests",
+    "type": "source"
+  },
+  "targetEntity": {
+    "id": "xbalanque-defeats-xiuhcoatl",
+    "type": "event"
+  },
+  "category": "evidence",
+  "categoryLabel": {
+    "en": "Sources & accounts",
+    "ru": "Источники и свидетельства"
+  },
+  "typeId": "cited-for-event",
+  "direction": "directed",
+  "inverseTypeId": "cites-source",
+  "inverseRelationshipType": {
+    "en": "Cites source",
+    "ru": "Ссылается на источник"
+  },
+  "relationshipStatus": "unknown",
+  "periodIds": [],
+  "relatedEventIds": [
+    "xbalanque-defeats-xiuhcoatl"
+  ],
+  "citations": [
+    {
+      "sourceId": "src-natlan-archon-quests",
+      "role": "context"
+    },
+    {
+      "sourceId": "src-natlan-dragon-history",
+      "role": "context"
+    }
+  ],
+  "contextualNotes": {
+    "en": "Materialized from the existing xbalanque-defeats-xiuhcoatl.sources field. This is a documented archive association, pending primary-source review; no duration or stronger certainty is inferred.",
+    "ru": "Выделено из существующего поля xbalanque-defeats-xiuhcoatl.sources. Это зафиксированная связь архива, ожидающая сверки с первоисточником; длительность и более высокая уверенность не выводятся."
+  },
+  "derivation": {
+    "recordId": "xbalanque-defeats-xiuhcoatl",
+    "field": "sources"
+  },
+  "provenance": {
+    "pack": "teyvat_regions_lore_pack.md",
+    "sections": [
+      "6.7"
+    ],
+    "verification": "pack-only",
+    "localization": "editorial-translation",
+    "notes": {
+      "en": "Research-pack summary; not independently checked against primary game text. Russian text is an editorial translation; official localization and exact source locators require review.",
+      "ru": "Сводка исследовательского пакета без независимой сверки с игровым текстом. Русский текст — редакторский перевод; официальная локализация и точные фрагменты источников требуют проверки."
+    }
+  }
+}

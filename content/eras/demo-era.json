@@ -28,5 +28,6 @@
     "type": "approximate",
     "yearsBeforePresent": 300,
     "uncertainty": 100
-  }
+  },
+  "encyclopediaId": "teyvat"
 }

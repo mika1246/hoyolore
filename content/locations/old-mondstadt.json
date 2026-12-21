@@ -1,0 +1,45 @@
+{
+  "id": "old-mondstadt",
+  "kind": "location",
+  "encyclopediaId": "teyvat",
+  "name": {
+    "en": "Old Mondstadt / Stormterror’s Lair",
+    "ru": "Старый Мондштадт / Логово Ужаса Бури"
+  },
+  "description": {
+    "en": "The site of Decarabian’s enclosed city; the pack also identifies the area as Stormterror’s Lair. One record preserves both names.",
+    "ru": "Место окружённого барьером города Декарабиана; пакет также называет эту область Логовом Ужаса Бури. Оба названия сохранены в одной записи."
+  },
+  "alternativeNames": [
+    "Stormterror’s Lair",
+    "Stormterror Lair",
+    "stormterror-lair",
+    "Логово Ужаса Бури"
+  ],
+  "sources": [
+    "src-venti-character-stories"
+  ],
+  "demo": false,
+  "citationNeeded": true,
+  "evidenceStatus": "strongly-implied",
+  "relatedEntities": [],
+  "createdInVersion": "v-regional-pack-1",
+  "lastModifiedInVersion": "v-regional-pack-1",
+  "lastReviewedInVersion": "v-regional-pack-1",
+  "reviewStatus": "needs-review",
+  "provenance": {
+    "pack": "teyvat_regions_lore_pack.md",
+    "sections": [
+      "1.2"
+    ],
+    "verification": "pack-only",
+    "localization": "editorial-translation",
+    "notes": {
+      "en": "Research-pack summary; not independently checked against primary game text. Russian text is an editorial translation; official localization and exact source locators require review.",
+      "ru": "Сводка исследовательского пакета без независимой сверки с игровым текстом. Русский текст — редакторский перевод; официальная локализация и точные фрагменты источников требуют проверки."
+    }
+  },
+  "region": "mondstadt",
+  "locationType": "historical-site",
+  "historicalStatus": "unknown"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "solovei",
+  "kind": "character",
+  "encyclopediaId": "teyvat",
+  "name": {
+    "en": "Solovei the Torchforger",
+    "ru": "Соловей — создатель факелов"
+  },
+  "description": {
+    "en": "A figure named as an originator of the Lightkeepers with allies responding to Abyssal disaster. Exact official name and source locator need review.",
+    "ru": "Фигура, названная основателем Светоносцев вместе с союзниками в ответ на катастрофу Бездны. Официальное имя и точный фрагмент источника требуют проверки."
+  },
+  "alternativeNames": [],
+  "sources": [
+    "src-nod-krai-world-quests"
+  ],
+  "demo": false,
+  "citationNeeded": true,
+  "evidenceStatus": "strongly-implied",
+  "relatedEntities": [],
+  "createdInVersion": "v-regional-pack-1",
+  "lastModifiedInVersion": "v-regional-pack-1",
+  "lastReviewedInVersion": "v-regional-pack-1",
+  "reviewStatus": "needs-review",
+  "provenance": {
+    "pack": "teyvat_regions_lore_pack.md",
+    "sections": [
+      "7.7"
+    ],
+    "verification": "pack-only",
+    "localization": "editorial-translation",
+    "notes": {
+      "en": "Research-pack summary; not independently checked against primary game text. Russian text is an editorial translation; official localization and exact source locators require review.",
+      "ru": "Сводка исследовательского пакета без независимой сверки с игровым текстом. Русский текст — редакторский перевод; официальная локализация и точные фрагменты источников требуют проверки."
+    }
+  },
+  "region": "snezhnaya",
+  "titles": [],
+  "affiliations": [],
+  "species": {
+    "en": "Not classified in this import",
+    "ru": "Не классифицировано в этом импорте"
+  },
+  "status": {
+    "en": "Historical record; details need review",
+    "ru": "Историческая запись; детали требуют проверки"
+  },
+  "category": "historical-figure",
+  "eras": [],
+  "biography": {
+    "en": "A figure named as an originator of the Lightkeepers with allies responding to Abyssal disaster. Exact official name and source locator need review.",
+    "ru": "Фигура, названная основателем Светоносцев вместе с союзниками в ответ на катастрофу Бездны. Официальное имя и точный фрагмент источника требуют проверки."
+  },
+  "relatedLocations": [],
+  "relatedTerms": []
+}

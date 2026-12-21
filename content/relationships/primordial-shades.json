@@ -45,5 +45,31 @@
     "en": "Created according to Before Sun and Moon",
     "ru": "Создал согласно Before Sun and Moon"
   },
-  "introducedInVersion": "v-research-pack-1"
+  "introducedInVersion": "v-research-pack-1",
+  "encyclopediaId": "teyvat",
+  "category": "historical",
+  "categoryLabel": {
+    "en": "Historical associations",
+    "ru": "Исторические связи"
+  },
+  "typeId": "creator",
+  "direction": "directed",
+  "relationshipStatus": "unknown",
+  "periodIds": [],
+  "relatedEventIds": [],
+  "citations": [
+    {
+      "sourceId": "src-before-sun-and-moon",
+      "role": "context"
+    }
+  ],
+  "contextualNotes": {
+    "en": "Existing evidence classification is preserved. Source passages and relationship duration require review unless explicitly documented.",
+    "ru": "Существующая оценка доказательств сохранена. Фрагменты источников и длительность связи требуют проверки, если они явно не установлены."
+  },
+  "inverseRelationshipType": {
+    "en": "Created by, according to Before Sun and Moon",
+    "ru": "Созданы согласно «До солнца и луны»"
+  },
+  "inverseTypeId": "inverse-creator"
 }

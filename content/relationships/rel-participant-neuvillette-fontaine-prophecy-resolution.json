@@ -1,0 +1,83 @@
+{
+  "id": "rel-participant-neuvillette-fontaine-prophecy-resolution",
+  "kind": "relationship",
+  "encyclopediaId": "teyvat",
+  "name": {
+    "en": "Participant in",
+    "ru": "Участник события"
+  },
+  "relationshipType": {
+    "en": "Participant in",
+    "ru": "Участник события"
+  },
+  "description": {
+    "en": "Neuvillette → Resolution of Fontaine’s prophecy: Participant in.",
+    "ru": "Невилет → Разрешение пророчества Фонтейна: Участник события."
+  },
+  "alternativeNames": [],
+  "sources": [
+    "src-fontaine-aq-masquerade"
+  ],
+  "demo": false,
+  "citationNeeded": true,
+  "evidenceStatus": "strongly-implied",
+  "reviewStatus": "needs-review",
+  "relatedEntities": [],
+  "createdInVersion": "v-regional-pack-1",
+  "lastModifiedInVersion": "v-regional-pack-1",
+  "lastReviewedInVersion": "v-regional-pack-1",
+  "introducedInVersion": "v-regional-pack-1",
+  "sourceEntity": {
+    "id": "neuvillette",
+    "type": "character"
+  },
+  "targetEntity": {
+    "id": "fontaine-prophecy-resolution",
+    "type": "event"
+  },
+  "category": "historical",
+  "categoryLabel": {
+    "en": "Historical associations",
+    "ru": "Исторические связи"
+  },
+  "typeId": "participant",
+  "direction": "directed",
+  "inverseTypeId": "has-participant",
+  "inverseRelationshipType": {
+    "en": "Has participant",
+    "ru": "Участник"
+  },
+  "relationshipStatus": "unknown",
+  "periodIds": [
+    "era-travelers-journey"
+  ],
+  "relatedEventIds": [
+    "fontaine-prophecy-resolution"
+  ],
+  "citations": [
+    {
+      "sourceId": "src-fontaine-aq-masquerade",
+      "role": "context"
+    }
+  ],
+  "contextualNotes": {
+    "en": "Materialized from the existing fontaine-prophecy-resolution.participants field. This is a documented archive association, pending primary-source review; no duration or stronger certainty is inferred.",
+    "ru": "Выделено из существующего поля fontaine-prophecy-resolution.participants. Это зафиксированная связь архива, ожидающая сверки с первоисточником; длительность и более высокая уверенность не выводятся."
+  },
+  "derivation": {
+    "recordId": "fontaine-prophecy-resolution",
+    "field": "participants"
+  },
+  "provenance": {
+    "pack": "teyvat_regions_lore_pack.md",
+    "sections": [
+      "5.11"
+    ],
+    "verification": "pack-only",
+    "localization": "editorial-translation",
+    "notes": {
+      "en": "Research-pack summary; not independently checked against primary game text. Russian text is an editorial translation; official localization and exact source locators require review.",
+      "ru": "Сводка исследовательского пакета без независимой сверки с игровым текстом. Русский текст — редакторский перевод; официальная локализация и точные фрагменты источников требуют проверки."
+    }
+  }
+}

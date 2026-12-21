@@ -42,5 +42,6 @@
     "ru": "Масштаб изменений истории за пределами явно показанных правок Ирминсуля неизвестен."
   },
   "introducedInVersion": "v-research-pack-1",
-  "status": "disputed"
+  "status": "disputed",
+  "encyclopediaId": "teyvat"
 }

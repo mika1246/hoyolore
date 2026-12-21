@@ -1,0 +1,56 @@
+{
+  "id": "rex-lapis-retirement-crisis",
+  "kind": "event",
+  "encyclopediaId": "teyvat",
+  "name": {
+    "en": "Rex Lapis’ retirement and political transition",
+    "ru": "Уход Властелина Камня и политический переход"
+  },
+  "description": {
+    "en": "Morax staged Rex Lapis’ death to test Liyue’s capacity for human government. The pack explicitly distinguishes this transition from the literal death of Morax.",
+    "ru": "Моракс инсценировал смерть Властелина Камня, проверяя готовность Ли Юэ к человеческому управлению. Пакет явно отличает этот переход от буквальной смерти Моракса."
+  },
+  "alternativeNames": [],
+  "sources": [
+    "src-liyue-archon-quest"
+  ],
+  "demo": false,
+  "citationNeeded": true,
+  "evidenceStatus": "strongly-implied",
+  "relatedEntities": [],
+  "createdInVersion": "v-regional-pack-1",
+  "lastModifiedInVersion": "v-regional-pack-1",
+  "lastReviewedInVersion": "v-regional-pack-1",
+  "reviewStatus": "needs-review",
+  "provenance": {
+    "pack": "teyvat_regions_lore_pack.md",
+    "sections": [
+      "2.14"
+    ],
+    "verification": "pack-only",
+    "localization": "editorial-translation",
+    "notes": {
+      "en": "Research-pack summary; not independently checked against primary game text. Russian text is an editorial translation; official localization and exact source locators require review.",
+      "ru": "Сводка исследовательского пакета без независимой сверки с игровым текстом. Русский текст — редакторский перевод; официальная локализация и точные фрагменты источников требуют проверки."
+    }
+  },
+  "date": {
+    "type": "unknown"
+  },
+  "regions": [
+    "liyue"
+  ],
+  "locations": [
+    "liyue-harbor"
+  ],
+  "participants": [
+    "zhongli"
+  ],
+  "relatedTerms": [],
+  "summary": {
+    "en": "Morax staged Rex Lapis’ death to test Liyue’s capacity for human government. The pack explicitly distinguishes this transition from the literal death of Morax.",
+    "ru": "Моракс инсценировал смерть Властелина Камня, проверяя готовность Ли Юэ к человеческому управлению. Пакет явно отличает этот переход от буквальной смерти Моракса."
+  },
+  "eventType": "regional-history",
+  "era": "era-travelers-journey"
+}

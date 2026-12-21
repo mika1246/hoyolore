@@ -1,0 +1,57 @@
+{
+  "id": "kuutar",
+  "kind": "character",
+  "encyclopediaId": "teyvat",
+  "name": {
+    "en": "Kuutar",
+    "ru": "Куутар"
+  },
+  "description": {
+    "en": "A focus of Frostmoon Scion worship after Cataclysm-era changes. Her exact ontology and current-version source trail require review.",
+    "ru": "Объект почитания Потомков Морозной Луны после перемен эпохи Катаклизма. Точная онтология и источники актуальной версии требуют проверки."
+  },
+  "alternativeNames": [],
+  "sources": [
+    "src-song-of-welkin-moon",
+    "src-hymns-of-far-north"
+  ],
+  "demo": false,
+  "citationNeeded": true,
+  "evidenceStatus": "strongly-implied",
+  "relatedEntities": [],
+  "createdInVersion": "v-regional-pack-1",
+  "lastModifiedInVersion": "v-regional-pack-1",
+  "lastReviewedInVersion": "v-regional-pack-1",
+  "reviewStatus": "needs-review",
+  "provenance": {
+    "pack": "teyvat_regions_lore_pack.md",
+    "sections": [
+      "7.9"
+    ],
+    "verification": "pack-only",
+    "localization": "editorial-translation",
+    "notes": {
+      "en": "Research-pack summary; not independently checked against primary game text. Russian text is an editorial translation; official localization and exact source locators require review.",
+      "ru": "Сводка исследовательского пакета без независимой сверки с игровым текстом. Русский текст — редакторский перевод; официальная локализация и точные фрагменты источников требуют проверки."
+    }
+  },
+  "region": "snezhnaya",
+  "titles": [],
+  "affiliations": [],
+  "species": {
+    "en": "Not classified in this import",
+    "ru": "Не классифицировано в этом импорте"
+  },
+  "status": {
+    "en": "Historical record; details need review",
+    "ru": "Историческая запись; детали требуют проверки"
+  },
+  "category": "historical-figure",
+  "eras": [],
+  "biography": {
+    "en": "A focus of Frostmoon Scion worship after Cataclysm-era changes. Her exact ontology and current-version source trail require review.",
+    "ru": "Объект почитания Потомков Морозной Луны после перемен эпохи Катаклизма. Точная онтология и источники актуальной версии требуют проверки."
+  },
+  "relatedLocations": [],
+  "relatedTerms": []
+}

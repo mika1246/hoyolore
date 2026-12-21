@@ -1,12 +1,12 @@
 # Content authoring and patch review
 
-This is an architecture-first demonstration, not a verified Genshin lore reference. All shipped content is marked `demo: true`; event dates, connections, coordinates, and territory outlines are synthetic examples. The research worksheet is explicitly not an original game source. Do not remove the demo flag until you have researched and cited a record. Names are directory scaffolds, not a license to invent facts.
+The archive includes sourced research-pack records alongside 19 explicitly labeled synthetic demos. Research packs still require primary-text and localization review; publication is not certification of canon. Demo event dates, connections, coordinates and territory outlines are synthetic. The research worksheet is not an original game source. Do not remove a demo flag until you have researched and cited its content, or infer facts merely from a name.
 
 ## Storage and common fields
 
-Every record is one UTF-8 JSON file below `content/`. English and Russian share an ID and a record. The `name` field is the display title for every kind, including events and sources. `lib/schema.ts` defines the discriminated TypeScript types. The validator checks runtime JSON independently of those types. IDs are globally unique lowercase slugs; do not rename them when changing translations.
+Every record is one UTF-8 JSON file below `content/`. English and Russian share an ID and a record. The `name` field is the display title for every kind, including events and sources. `lib/schema.ts` defines the discriminated TypeScript types. The validator checks runtime JSON independently of those types. IDs are lowercase slugs, unique within their explicit `encyclopediaId`; do not rename them when changing translations.
 
-Run `npm run new-record -- character your-id` to create a template. The command supports all twelve kinds and never overwrites an existing file. It creates an incomplete demo scaffold; fill every required field and resolve references before validation. Existing demo files are also complete structural examples.
+Run `npm run new-record -- character your-id` to create a template. The command supports all fourteen kinds and never overwrites an existing file. It creates an incomplete demo scaffold; fill every required field and resolve references before validation. Existing demo files are also complete structural examples.
 
 Common fields:
 
@@ -37,9 +37,11 @@ Use real version record IDs instead of demo versions for researched content. All
 
 Create `content/characters/<id>.json` with `kind: character`. In addition to common fields, set `region`, `titles` (localized array), `affiliations` (localized array), `species`, `status`, `category`, `eras`, `biography`, `relatedLocations`, and `relatedTerms`. Optional `portrait` is a licensed image path. Categories are extensible strings; supported conventions are `playable`, `npc`, `historical-figure`, `deity`, and `other`. Set dates and participation in event records rather than duplicating history in a character record.
 
-## Add a Character Relationship
+## Add an Entity Relationship
 
-Create `content/relationships/<id>.json`, kind `relationship`, with `sourceCharacter`, `targetCharacter`, localized `relationshipType`, and `introducedInVersion`. Attach evidence status and original source IDs. It automatically appears on both character pages, with links to the other person and the full relationship record. This is an edge ready for a future graph; no graph visualization is needed now.
+Create a relationship record with typed `sourceEntity` and `targetEntity`, explicit `encyclopediaId`, open category/type slugs, localized forward/inverse labels, direction, status, evidence and original source references. Optional start/end dates, era/event links, contextual notes and supporting/contradicting citations preserve historical changes and competing accounts. Legacy character endpoints remain compatible. One symmetric record appears from both endpoints; two different periods or types use distinct IDs.
+
+See [relationship and timeline authoring](RELATIONSHIPS_AND_TIMELINE.md) for the full schema, examples, conversion command, scoped retrieval, evidence rules and database projection. Relevant entity pages expose category/type/period/certainty filters. No graph visualization is implemented.
 
 ## Add a Region
 
@@ -71,13 +73,13 @@ Date examples:
 {"type":"unknown"}
 ```
 
-Use exact dates only when supported. Approximate uncertainty is a radius, so 2600 ± 200 overlaps 2400–2800 BP. Range ends are inclusive. Relative references must point to events; cycles are rejected. Relative and unknown dates appear outside the numeric lanes, with no invented date. Before/after bounds remain open-ended. BP is relative to the project's narrative present, not the computer's calendar year.
+Use exact dates only when supported. Approximate uncertainty is a radius, so 2600 ± 200 overlaps 2400–2800 BP. Range ends are inclusive. Relative references must point to events; cycles are rejected. Relative and unknown dates appear outside the numeric lanes, with no invented date. Before/after bounds remain open-ended. BP is relative to the project's narrative present, not the computer's calendar year. Negative BP represents future narrative dates. The numeric timeline derives finite documented bounds and a small display margin, including authored approximate uncertainty; one-sided, relative, unknown, disputed/theoretical and non-BP dates remain in era groups. Older/future additions automatically extend the range; no fallback chronology is assigned.
 
 To put an event on the map, create a Location with justified coordinates, then include its ID in the event's `locations`. Do not add markers in component code. Locations and territories are visible at the selected central BP; events use overlap with the selected time window. Thus an event may be listed as unmapped if its location did not exist at the selected center. This distinction is intentional and visible.
 
 ## Add an Era
 
-Create `content/eras/<id>.json`, kind `era`, with `start` and `end` date structures. Named eras populate the selector. Eras with numeric bounds can set the time window; relative/unknown eras remain descriptive and should be explored through event links. Boundaries may be approximate.
+Create `content/eras/<id>.json`, kind `era`, with `start` and `end` date structures. Named eras populate the selector. Selecting an era derives the view from its usable event dates; undated eras remain accessible through their ordered event groups. Era boundaries do not assign dates to events. Boundaries may be approximate.
 
 ## Create and cite a Source
 
@@ -146,4 +148,4 @@ Validation errors fail the command: duplicate IDs, missing localization, broken 
 
 ## Deliberate limits
 
-No automatic lore ingestion, copied wiki content, canonical initial chronology, official base map, external search infrastructure, complex relationship graph, public editing, authentication, or cloud database is included. Search currently ships a lightweight local index; split it by type or introduce server-side storage once corpus size requires it. Local review exports are explicit to preserve portable JSON and human authority. A relational database can later map IDs to primary keys and typed references to joins without redesigning the conceptual model.
+No automatic lore invention, copied wiki content, official base map, external search infrastructure, graph visualization, public editing or authentication is included. Supabase migrations/imports/reads and local PostgreSQL validation are implemented; hosted configuration remains pending (see `SUPABASE_SETUP.md`). Search currently ships a lightweight local index; split it by type or introduce server-side storage once corpus size requires it. Local review exports are explicit to preserve portable JSON and human authority. The existing mirrored Postgres store preserves scoped stable IDs and typed references, while JSON remains the default authoring source.

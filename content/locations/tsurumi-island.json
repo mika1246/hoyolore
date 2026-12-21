@@ -1,0 +1,40 @@
+{
+  "id": "tsurumi-island",
+  "kind": "location",
+  "encyclopediaId": "teyvat",
+  "name": {
+    "en": "Tsurumi Island",
+    "ru": "Остров Цуруми"
+  },
+  "description": {
+    "en": "An island with an older civilization layer and a later Thunderbird-worshipping population. Their histories and the repeating ghostly cycle are distinct.",
+    "ru": "Остров с более древним цивилизационным слоем и позднейшим населением, поклонявшимся Громовой птице. Их истории и повторяющийся призрачный цикл различаются."
+  },
+  "alternativeNames": [],
+  "sources": [
+    "src-through-the-mists"
+  ],
+  "demo": false,
+  "citationNeeded": true,
+  "evidenceStatus": "strongly-implied",
+  "relatedEntities": [],
+  "createdInVersion": "v-regional-pack-1",
+  "lastModifiedInVersion": "v-regional-pack-1",
+  "lastReviewedInVersion": "v-regional-pack-1",
+  "reviewStatus": "needs-review",
+  "provenance": {
+    "pack": "teyvat_regions_lore_pack.md",
+    "sections": [
+      "3.9"
+    ],
+    "verification": "pack-only",
+    "localization": "editorial-translation",
+    "notes": {
+      "en": "Research-pack summary; not independently checked against primary game text. Russian text is an editorial translation; official localization and exact source locators require review.",
+      "ru": "Сводка исследовательского пакета без независимой сверки с игровым текстом. Русский текст — редакторский перевод; официальная локализация и точные фрагменты источников требуют проверки."
+    }
+  },
+  "region": "inazuma",
+  "locationType": "historical-site",
+  "historicalStatus": "exists"
+}

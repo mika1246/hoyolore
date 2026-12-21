@@ -1,0 +1,88 @@
+{
+  "id": "rel-participant-remus-fall-of-remuria",
+  "kind": "relationship",
+  "encyclopediaId": "teyvat",
+  "name": {
+    "en": "Participant in",
+    "ru": "Участник события"
+  },
+  "relationshipType": {
+    "en": "Participant in",
+    "ru": "Участник события"
+  },
+  "description": {
+    "en": "Remus → Fall of Remuria: Participant in.",
+    "ru": "Рем → Падение Ремурии: Участник события."
+  },
+  "alternativeNames": [],
+  "sources": [
+    "src-history-decline-fall-remuria",
+    "src-canticles-of-harmony"
+  ],
+  "demo": false,
+  "citationNeeded": true,
+  "evidenceStatus": "approximate",
+  "reviewStatus": "needs-review",
+  "relatedEntities": [],
+  "createdInVersion": "v-regional-pack-1",
+  "lastModifiedInVersion": "v-regional-pack-1",
+  "lastReviewedInVersion": "v-regional-pack-1",
+  "introducedInVersion": "v-regional-pack-1",
+  "sourceEntity": {
+    "id": "remus",
+    "type": "character"
+  },
+  "targetEntity": {
+    "id": "fall-of-remuria",
+    "type": "event"
+  },
+  "category": "historical",
+  "categoryLabel": {
+    "en": "Historical associations",
+    "ru": "Исторические связи"
+  },
+  "typeId": "participant",
+  "direction": "directed",
+  "inverseTypeId": "has-participant",
+  "inverseRelationshipType": {
+    "en": "Has participant",
+    "ru": "Участник"
+  },
+  "relationshipStatus": "unknown",
+  "periodIds": [
+    "era-archon-war"
+  ],
+  "relatedEventIds": [
+    "fall-of-remuria"
+  ],
+  "citations": [
+    {
+      "sourceId": "src-history-decline-fall-remuria",
+      "role": "context"
+    },
+    {
+      "sourceId": "src-canticles-of-harmony",
+      "role": "context"
+    }
+  ],
+  "contextualNotes": {
+    "en": "Materialized from the existing fall-of-remuria.participants field. This is a documented archive association, pending primary-source review; no duration or stronger certainty is inferred.",
+    "ru": "Выделено из существующего поля fall-of-remuria.participants. Это зафиксированная связь архива, ожидающая сверки с первоисточником; длительность и более высокая уверенность не выводятся."
+  },
+  "derivation": {
+    "recordId": "fall-of-remuria",
+    "field": "participants"
+  },
+  "provenance": {
+    "pack": "teyvat_regions_lore_pack.md",
+    "sections": [
+      "5.6"
+    ],
+    "verification": "pack-only",
+    "localization": "editorial-translation",
+    "notes": {
+      "en": "Research-pack summary; not independently checked against primary game text. Russian text is an editorial translation; official localization and exact source locators require review.",
+      "ru": "Сводка исследовательского пакета без независимой сверки с игровым текстом. Русский текст — редакторский перевод; официальная локализация и точные фрагменты источников требуют проверки."
+    }
+  }
+}

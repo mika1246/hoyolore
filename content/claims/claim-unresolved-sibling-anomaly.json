@@ -43,5 +43,6 @@
     "ru": "Почему близнец присутствует в записях Ирминсуля, а Путешественник — нет, остаётся необъяснённым."
   },
   "introducedInVersion": "v-research-pack-1",
-  "status": "disputed"
+  "status": "disputed",
+  "encyclopediaId": "teyvat"
 }

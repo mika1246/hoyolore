@@ -46,5 +46,34 @@
     "en": "Possible identity supported by later material",
     "ru": "Возможная идентичность по поздним материалам"
   },
-  "introducedInVersion": "v-research-pack-1"
+  "introducedInVersion": "v-research-pack-1",
+  "encyclopediaId": "teyvat",
+  "category": "historical",
+  "categoryLabel": {
+    "en": "Historical associations",
+    "ru": "Исторические связи"
+  },
+  "typeId": "possible-identity",
+  "direction": "symmetric",
+  "relationshipStatus": "unknown",
+  "periodIds": [],
+  "relatedEventIds": [],
+  "citations": [
+    {
+      "sourceId": "src-hymns-of-far-north",
+      "role": "context"
+    },
+    {
+      "sourceId": "src-fontaine-aq-finale",
+      "role": "context"
+    }
+  ],
+  "contextualNotes": {
+    "en": "Existing evidence classification is preserved. Source passages and relationship duration require review unless explicitly documented.",
+    "ru": "Существующая оценка доказательств сохранена. Фрагменты источников и длительность связи требуют проверки, если они явно не установлены."
+  },
+  "inverseRelationshipType": {
+    "en": "Possible identity supported by later material",
+    "ru": "Возможная идентичность по поздним материалам"
+  }
 }

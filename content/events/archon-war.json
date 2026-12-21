@@ -49,5 +49,6 @@
     "en": "An umbrella for regional conflicts among gods, rather than one synchronized battle. The final seat was claimed approximately 2000 BP; the beginning is described only as several millennia ago. The pack does not identify a precise primary passage for this overview.",
     "ru": "Общее название региональных конфликтов богов, а не одной синхронной битвы. Последний престол был занят примерно 2000 BP; начало описано лишь как несколько тысячелетий назад. Точный фрагмент первоисточника для обзора в пакете не указан."
   },
-  "eventType": "war"
+  "eventType": "war",
+  "encyclopediaId": "teyvat"
 }

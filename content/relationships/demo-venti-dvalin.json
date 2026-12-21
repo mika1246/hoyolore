@@ -25,5 +25,29 @@
     "en": "Relationship to research",
     "ru": "Связь для исследования"
   },
-  "introducedInVersion": "demo-1"
+  "introducedInVersion": "demo-1",
+  "encyclopediaId": "teyvat",
+  "sourceEntity": {
+    "id": "venti",
+    "type": "character"
+  },
+  "targetEntity": {
+    "id": "dvalin",
+    "type": "character"
+  },
+  "category": "other",
+  "categoryLabel": {
+    "en": "Other documented relationships",
+    "ru": "Другие документированные связи"
+  },
+  "typeId": "research-association",
+  "direction": "unspecified",
+  "relationshipStatus": "unknown",
+  "periodIds": [],
+  "relatedEventIds": [],
+  "citations": [],
+  "contextualNotes": {
+    "en": "Existing evidence classification is preserved. Source passages and relationship duration require review unless explicitly documented.",
+    "ru": "Существующая оценка доказательств сохранена. Фрагменты источников и длительность связи требуют проверки, если они явно не установлены."
+  }
 }

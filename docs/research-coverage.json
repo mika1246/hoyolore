@@ -1,0 +1,1160 @@
+{
+  "counts": {
+    "character": 67,
+    "civilization": 6,
+    "claim": 24,
+    "era": 13,
+    "event": 50,
+    "faction": 8,
+    "geometry": 1,
+    "location": 23,
+    "region": 8,
+    "relationship": 212,
+    "source": 69,
+    "term": 32,
+    "territory": 1,
+    "version": 11
+  },
+  "total": 525,
+  "demos": 19,
+  "localized": 525,
+  "orphanErrors": [],
+  "coverage": [
+    {
+      "pack": "teyvat_core_lore_research_pack.md",
+      "sections": [
+        {
+          "section": "1.1",
+          "title": "Teyvat",
+          "records": [
+            "teyvat"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "1.2",
+          "title": "Light Realm, Human Realm, Void Realm",
+          "records": [
+            "src-three-realms-gateway-offering",
+            "human-realm",
+            "light-realm",
+            "void-realm"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "2.1",
+          "title": "Seven Sovereigns",
+          "records": [
+            "neuvillette-sovereign",
+            "nibelung-sovereigns",
+            "hydro-sovereign",
+            "seven-sovereigns",
+            "sovereign"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "2.2",
+          "title": "Nibelung",
+          "records": [
+            "nibelung",
+            "claim-unresolved-nibelung-descender",
+            "nibelung-sovereigns"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "3.1",
+          "title": "Heavenly Principles",
+          "records": [
+            "sustainer-of-heavenly-principles",
+            "celestia",
+            "first-descender",
+            "heavenly-principles"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "3.2",
+          "title": "Primordial One / Phanes",
+          "records": [
+            "primordial-one",
+            "claim-unresolved-primordial-phanes",
+            "primordial-shades"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "3.3",
+          "title": "Four Shades",
+          "records": [
+            "ruler-of-life",
+            "istaroth-shades",
+            "ronova-shades",
+            "four-shades"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "4.1",
+          "title": "Three Moons / Moon Goddesses",
+          "records": [
+            "aria",
+            "canon",
+            "sonnet"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "5.1",
+          "title": "Defeat of the Sovereigns",
+          "records": [],
+          "status": "needs-coverage-review"
+        },
+        {
+          "section": "5.2",
+          "title": "Creation/remaking for humanity",
+          "records": [],
+          "status": "needs-coverage-review"
+        },
+        {
+          "section": "6.1",
+          "title": "Core event",
+          "records": [
+            "nibelung",
+            "war-of-funerary-flame",
+            "nibelung-heavenly",
+            "rel-associated-location-war-of-funerary-flame-enkanomiya",
+            "rel-cited-for-event-src-nahida-story-quest-act2-war-of-funerary-flame",
+            "rel-cited-for-event-src-natlan-dragon-history-war-of-funerary-flame",
+            "rel-cited-for-event-src-song-of-welkin-moon-war-of-funerary-flame",
+            "rel-participant-nibelung-war-of-funerary-flame"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "6.2",
+          "title": "Enkanomiya falls",
+          "records": [
+            "fall-of-enkanomiya",
+            "rel-associated-location-fall-of-enkanomiya-enkanomiya",
+            "rel-cited-for-event-src-before-sun-and-moon-fall-of-enkanomiya",
+            "rel-cited-for-event-src-enkanomiya-world-quests-fall-of-enkanomiya",
+            "rel-participant-istaroth-fall-of-enkanomiya"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "6.3",
+          "title": "Sumeru / Great Red Sand transformation",
+          "records": [
+            "ancient-sumeru-celestial-nail",
+            "sumeru",
+            "rel-associated-location-ancient-sumeru-celestial-nail-great-red-sand-desert",
+            "rel-cited-for-event-src-nahida-story-quest-act2-ancient-sumeru-celestial-nail",
+            "rel-participant-apep-ancient-sumeru-celestial-nail"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "6.4",
+          "title": "Natlan's Ley Lines are devastated",
+          "records": [
+            "creation-of-night-kingdom",
+            "natlan-ley-line-destruction",
+            "natlan",
+            "rel-associated-location-creation-of-night-kingdom-night-kingdom",
+            "rel-cited-for-event-src-natlan-dragon-history-natlan-ley-line-destruction",
+            "rel-cited-for-event-src-night-kingdom-dialogue-creation-of-night-kingdom",
+            "rel-participant-ronova-creation-of-night-kingdom"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "6.5",
+          "title": "Ancient lunar catastrophe",
+          "records": [
+            "ancient-lunar-catastrophe",
+            "rel-cited-for-event-src-song-of-welkin-moon-ancient-lunar-catastrophe",
+            "rel-participant-nibelung-ancient-lunar-catastrophe"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "8.1",
+          "title": "Definition",
+          "records": [
+            "claim-traveler-fourth-descender"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "8.2",
+          "title": "Third Descender / Saarelainen",
+          "records": [
+            "saarelainen",
+            "third-descender",
+            "claim-gnoses-from-third-descender",
+            "claim-saarelainen-is-third-descender",
+            "creation-of-gnoses",
+            "saarelainen-death",
+            "rel-cited-for-event-src-fontaine-aq-finale-creation-of-gnoses",
+            "rel-cited-for-event-src-hymns-of-far-north-saarelainen-death",
+            "rel-cited-for-event-src-neuvillette-character-story-vision-creation-of-gnoses",
+            "rel-participant-saarelainen-saarelainen-death",
+            "rel-participant-third-descender-creation-of-gnoses",
+            "saarelainen-third-descender",
+            "third-descender-gnoses"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "9.1",
+          "title": "Gnoses",
+          "records": [
+            "claim-gnoses-from-third-descender",
+            "creation-of-gnoses",
+            "rel-cited-for-event-src-fontaine-aq-finale-creation-of-gnoses",
+            "rel-cited-for-event-src-neuvillette-character-story-vision-creation-of-gnoses",
+            "rel-participant-third-descender-creation-of-gnoses",
+            "gnosis"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "9.2",
+          "title": "Elemental Authorities",
+          "records": [
+            "heavenly-authority",
+            "heavenly-sovereigns",
+            "divine-throne",
+            "elemental-authority"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "10.1",
+          "title": "General event",
+          "records": [
+            "archon-war-end"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "10.2",
+          "title": "The Seven",
+          "records": [
+            "venti",
+            "zhongli",
+            "the-seven"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "11.1",
+          "title": "Irminsul",
+          "records": [
+            "irminsul"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "11.2",
+          "title": "Ley Lines",
+          "records": [
+            "ley-lines"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "18.1",
+          "title": "Core event",
+          "records": [],
+          "status": "needs-coverage-review"
+        }
+      ]
+    },
+    {
+      "pack": "teyvat_regions_lore_pack.md",
+      "sections": [
+        {
+          "section": "1.1",
+          "title": "Regional identity",
+          "records": [],
+          "status": "needs-coverage-review"
+        },
+        {
+          "section": "1.2",
+          "title": "Decarabian and Old Mondstadt",
+          "records": [
+            "decarabian",
+            "old-mondstadt"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "1.3",
+          "title": "Andrius",
+          "records": [
+            "andrius"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "1.4",
+          "title": "Rebellion against Decarabian",
+          "records": [
+            "amos",
+            "nameless-bard",
+            "old-mondstadt-rebellion",
+            "gunnhildr-clan",
+            "rel-associated-location-old-mondstadt-rebellion-old-mondstadt",
+            "rel-cited-for-event-src-amos-bow-old-mondstadt-rebellion",
+            "rel-cited-for-event-src-venti-character-stories-old-mondstadt-rebellion",
+            "rel-cited-for-event-src-venti-story-quest-old-mondstadt-rebellion",
+            "rel-participant-amos-old-mondstadt-rebellion",
+            "rel-participant-decarabian-old-mondstadt-rebellion",
+            "rel-participant-nameless-bard-old-mondstadt-rebellion",
+            "rel-participant-venti-old-mondstadt-rebellion",
+            "venti-nameless-bard-appearance"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "1.5",
+          "title": "Foundation of modern Mondstadt",
+          "records": [
+            "foundation-modern-mondstadt",
+            "mondstadt-city",
+            "rel-associated-location-foundation-modern-mondstadt-mondstadt-city",
+            "rel-cited-for-event-src-venti-character-stories-foundation-modern-mondstadt",
+            "rel-participant-venti-foundation-modern-mondstadt"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "1.6",
+          "title": "Four Winds",
+          "records": [
+            "claim-four-winds-changing-titles",
+            "four-winds",
+            "rel-recorded-affiliation-andrius-four-winds",
+            "rel-recorded-affiliation-dvalin-four-winds"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "1.7",
+          "title": "Aristocratic period",
+          "records": [
+            "mondstadt-aristocratic-era",
+            "lawrence-clan"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "1.8",
+          "title": "Vanessa's rebellion",
+          "records": [
+            "vanessa",
+            "vanessa-rebellion",
+            "knights-of-favonius",
+            "rel-associated-location-vanessa-rebellion-mondstadt-city",
+            "rel-cited-for-event-src-breeze-amidst-the-forest-vanessa-rebellion",
+            "rel-cited-for-event-src-official-manga-mondstadt-vanessa-rebellion",
+            "rel-participant-vanessa-vanessa-rebellion",
+            "rel-participant-venti-vanessa-rebellion",
+            "rel-recorded-affiliation-vanessa-knights-of-favonius"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "1.9",
+          "title": "Durin and the Cataclysm",
+          "records": [],
+          "status": "needs-coverage-review"
+        },
+        {
+          "section": "1.10",
+          "title": "Dvalin crisis",
+          "records": [
+            "diluc",
+            "jean",
+            "dvalin-stormterror-crisis",
+            "rel-associated-location-dvalin-stormterror-crisis-old-mondstadt",
+            "rel-cited-for-event-src-prologue-archon-quest-dvalin-stormterror-crisis",
+            "rel-participant-diluc-dvalin-stormterror-crisis",
+            "rel-participant-dvalin-dvalin-stormterror-crisis",
+            "rel-participant-jean-dvalin-stormterror-crisis",
+            "rel-participant-traveler-dvalin-stormterror-crisis",
+            "rel-participant-venti-dvalin-stormterror-crisis"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "1.11",
+          "title": "Mondstadt high-priority sources",
+          "records": [
+            "src-amos-bow",
+            "src-elegy-for-the-end",
+            "src-gunnhildr-biography",
+            "src-official-manga-mondstadt",
+            "src-prologue-archon-quest",
+            "src-the-stringless",
+            "src-venti-character-stories",
+            "src-venti-story-quest",
+            "src-wolfs-gravestone"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "2.1",
+          "title": "Regional identity",
+          "records": [],
+          "status": "needs-coverage-review"
+        },
+        {
+          "section": "2.2",
+          "title": "Morax",
+          "records": [],
+          "status": "needs-coverage-review"
+        },
+        {
+          "section": "2.3",
+          "title": "Guizhong",
+          "records": [
+            "guizhong",
+            "guizhong-morax-alliance"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "2.4",
+          "title": "Guili Assembly",
+          "records": [
+            "guili-assembly",
+            "claim-guili-arrival-order",
+            "guili-plains",
+            "rel-recorded-affiliation-guizhong-guili-assembly",
+            "rel-recorded-affiliation-marchosius-guili-assembly",
+            "rel-recorded-affiliation-zhongli-guili-assembly"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "2.5",
+          "title": "Fall of Guili Assembly",
+          "records": [
+            "claim-guizhong-death-cause",
+            "fall-of-guili-assembly",
+            "rel-associated-location-fall-of-guili-assembly-guili-plains",
+            "rel-cited-for-event-src-memory-of-dust-fall-of-guili-assembly",
+            "rel-cited-for-event-src-stone-tablet-compilations-fall-of-guili-assembly",
+            "rel-cited-for-event-src-treasure-lost-treasure-found-fall-of-guili-assembly",
+            "rel-participant-guizhong-fall-of-guili-assembly",
+            "rel-participant-zhongli-fall-of-guili-assembly"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "2.6",
+          "title": "Foundation of Liyue Harbor",
+          "records": [
+            "foundation-liyue-harbor",
+            "liyue-harbor",
+            "rel-associated-location-foundation-liyue-harbor-liyue-harbor",
+            "rel-cited-for-event-src-stone-tablet-compilations-foundation-liyue-harbor",
+            "rel-cited-for-event-src-treasure-lost-treasure-found-foundation-liyue-harbor",
+            "rel-participant-marchosius-foundation-liyue-harbor",
+            "rel-participant-zhongli-foundation-liyue-harbor"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "2.7",
+          "title": "Marchosius / Guoba",
+          "records": [
+            "marchosius"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "2.8",
+          "title": "Adepti",
+          "records": [],
+          "status": "needs-coverage-review"
+        },
+        {
+          "section": "2.9",
+          "title": "Yakshas",
+          "records": [
+            "xiao",
+            "yakshas",
+            "rel-recorded-affiliation-bosacius-yakshas",
+            "rel-recorded-affiliation-xiao-yakshas"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "2.10",
+          "title": "Osial",
+          "records": [
+            "osial",
+            "osial-modern-return",
+            "sealing-of-osial",
+            "guyun-stone-forest",
+            "morax-osial-conflict",
+            "rel-associated-location-osial-modern-return-guyun-stone-forest",
+            "rel-associated-location-sealing-of-osial-guyun-stone-forest",
+            "rel-cited-for-event-src-liyue-archon-quest-osial-modern-return",
+            "rel-cited-for-event-src-liyue-archon-quest-sealing-of-osial",
+            "rel-participant-osial-osial-modern-return",
+            "rel-participant-osial-sealing-of-osial",
+            "rel-participant-zhongli-sealing-of-osial"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "2.11",
+          "title": "Havria",
+          "records": [
+            "havria",
+            "death-of-havria",
+            "rel-cited-for-event-src-zhongli-story-quest-havria-death-of-havria",
+            "rel-participant-havria-death-of-havria"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "2.12",
+          "title": "Chenyu Vale",
+          "records": [],
+          "status": "needs-coverage-review"
+        },
+        {
+          "section": "2.13",
+          "title": "The Chasm",
+          "records": [
+            "bosacius",
+            "chasm-cataclysm-battle",
+            "rel-associated-location-chasm-cataclysm-battle-the-chasm",
+            "rel-cited-for-event-src-perilous-trail-chasm-cataclysm-battle",
+            "rel-participant-bosacius-chasm-cataclysm-battle"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "2.14",
+          "title": "Modern Liyue transition",
+          "records": [
+            "claim-rex-lapis-staged-death",
+            "rex-lapis-retirement-crisis",
+            "rel-associated-location-rex-lapis-retirement-crisis-liyue-harbor",
+            "rel-cited-for-event-src-liyue-archon-quest-rex-lapis-retirement-crisis",
+            "rel-participant-zhongli-rex-lapis-retirement-crisis"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "2.15",
+          "title": "Liyue high-priority sources",
+          "records": [
+            "src-chenyu-vale-world-quests",
+            "src-liyue-archon-quest",
+            "src-memory-of-dust",
+            "src-moonchase-stove-god",
+            "src-perilous-trail",
+            "src-stone-tablet-compilations",
+            "src-treasure-lost-treasure-found",
+            "src-xiao-character-stories",
+            "src-yaksha-guardian-adepti",
+            "src-zhongli-story-quest-azhdaha",
+            "src-zhongli-story-quest-havria"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "3.1",
+          "title": "Regional identity",
+          "records": [],
+          "status": "needs-coverage-review"
+        },
+        {
+          "section": "3.2",
+          "title": "Enkanomiya",
+          "records": [],
+          "status": "needs-coverage-review"
+        },
+        {
+          "section": "3.3",
+          "title": "Orobashi",
+          "records": [
+            "orobashi"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "3.4",
+          "title": "Watatsumi foundation",
+          "records": [
+            "foundation-watatsumi",
+            "watatsumi-island",
+            "rel-associated-location-foundation-watatsumi-enkanomiya",
+            "rel-associated-location-foundation-watatsumi-watatsumi-island",
+            "rel-cited-for-event-src-enkanomiya-world-quests-foundation-watatsumi",
+            "rel-cited-for-event-src-sangonomiya-chronicles-foundation-watatsumi",
+            "rel-participant-orobashi-foundation-watatsumi"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "3.5",
+          "title": "Orobashi's death",
+          "records": [
+            "death-of-orobashi",
+            "rel-cited-for-event-src-sangonomiya-chronicles-death-of-orobashi",
+            "rel-participant-ei-death-of-orobashi",
+            "rel-participant-orobashi-death-of-orobashi"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "3.6",
+          "title": "Raiden Makoto and Ei",
+          "records": [],
+          "status": "needs-coverage-review"
+        },
+        {
+          "section": "3.7",
+          "title": "Kitsune Saiguu",
+          "records": [
+            "kitsune-saiguu"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "3.8",
+          "title": "Chiyo",
+          "records": [
+            "chiyo"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "3.9",
+          "title": "Tsurumi Island",
+          "records": [
+            "kanna-kapatcir",
+            "ruu",
+            "tsurumi-thunderbird-destruction",
+            "tsurumi-island",
+            "rel-associated-location-tsurumi-thunderbird-destruction-tsurumi-island",
+            "rel-cited-for-event-src-through-the-mists-tsurumi-thunderbird-destruction",
+            "rel-participant-kanna-kapatcir-tsurumi-thunderbird-destruction",
+            "rel-participant-ruu-tsurumi-thunderbird-destruction"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "3.10",
+          "title": "Seirai Island",
+          "records": [
+            "seirai-island"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "3.11",
+          "title": "Sacred Sakura temporal event",
+          "records": [],
+          "status": "needs-coverage-review"
+        },
+        {
+          "section": "3.12",
+          "title": "Inazuma high-priority sources",
+          "records": [
+            "src-raiden-character-stories",
+            "src-sangonomiya-chronicles",
+            "src-seirai-stormchasers",
+            "src-through-the-mists"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "4.1",
+          "title": "Regional identity",
+          "records": [],
+          "status": "needs-coverage-review"
+        },
+        {
+          "section": "4.2",
+          "title": "Apep and ancient dragon layer",
+          "records": [],
+          "status": "needs-coverage-review"
+        },
+        {
+          "section": "4.3",
+          "title": "Three God-Kings",
+          "records": [
+            "deshret-nabu-cooperation",
+            "deshret-rukkhadevata-cooperation",
+            "rukkhadevata-nabu-cooperation"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "4.4",
+          "title": "Nabu Malikata / Goddess of Flowers",
+          "records": [],
+          "status": "needs-coverage-review"
+        },
+        {
+          "section": "4.5",
+          "title": "Ay-Khanoum",
+          "records": [
+            "ay-khanoum",
+            "rel-recorded-affiliation-greater-lord-rukkhadevata-ay-khanoum",
+            "rel-recorded-affiliation-king-deshret-ay-khanoum",
+            "rel-recorded-affiliation-nabu-malikata-ay-khanoum"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "4.6",
+          "title": "King Deshret",
+          "records": [],
+          "status": "needs-coverage-review"
+        },
+        {
+          "section": "4.7",
+          "title": "Forbidden Knowledge disaster",
+          "records": [],
+          "status": "needs-coverage-review"
+        },
+        {
+          "section": "4.8",
+          "title": "Post-Deshret city-states",
+          "records": [
+            "desert-vassal-states-era"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "4.9",
+          "title": "Gurabad",
+          "records": [
+            "liloupar",
+            "gurabad"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "4.10",
+          "title": "Rukkhadevata and rainforest civilization",
+          "records": [],
+          "status": "needs-coverage-review"
+        },
+        {
+          "section": "4.11",
+          "title": "Akademiya",
+          "records": [
+            "sumeru-akademiya"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "4.12",
+          "title": "Cataclysm in Sumeru",
+          "records": [],
+          "status": "needs-coverage-review"
+        },
+        {
+          "section": "4.13",
+          "title": "Sumeru high-priority sources",
+          "records": [
+            "src-apocalypse-lost",
+            "src-dirge-of-bilqis",
+            "src-gilded-dreams"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "5.1",
+          "title": "Regional identity",
+          "records": [],
+          "status": "needs-coverage-review"
+        },
+        {
+          "section": "5.2",
+          "title": "Primordial Sea",
+          "records": [],
+          "status": "needs-coverage-review"
+        },
+        {
+          "section": "5.3",
+          "title": "Egeria",
+          "records": [],
+          "status": "needs-coverage-review"
+        },
+        {
+          "section": "5.4",
+          "title": "Oceanids and Fontainian humans",
+          "records": [],
+          "status": "needs-coverage-review"
+        },
+        {
+          "section": "5.5",
+          "title": "Remus and Remuria",
+          "records": [
+            "remus",
+            "remuria",
+            "rel-recorded-affiliation-remus-remuria"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "5.6",
+          "title": "Fall of Remuria",
+          "records": [
+            "fall-of-remuria",
+            "rel-cited-for-event-src-canticles-of-harmony-fall-of-remuria",
+            "rel-cited-for-event-src-history-decline-fall-remuria-fall-of-remuria",
+            "rel-participant-remus-fall-of-remuria"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "5.7",
+          "title": "Egeria's Fontaine",
+          "records": [],
+          "status": "needs-coverage-review"
+        },
+        {
+          "section": "5.8",
+          "title": "Egeria's death",
+          "records": [],
+          "status": "needs-coverage-review"
+        },
+        {
+          "section": "5.9",
+          "title": "Focalors and Furina",
+          "records": [
+            "furina"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "5.10",
+          "title": "Neuvillette",
+          "records": [],
+          "status": "needs-coverage-review"
+        },
+        {
+          "section": "5.11",
+          "title": "Fontaine prophecy resolution",
+          "records": [
+            "fontaine-prophecy-resolution",
+            "rel-cited-for-event-src-fontaine-aq-masquerade-fontaine-prophecy-resolution",
+            "rel-participant-focalors-fontaine-prophecy-resolution",
+            "rel-participant-furina-fontaine-prophecy-resolution",
+            "rel-participant-neuvillette-fontaine-prophecy-resolution"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "5.12",
+          "title": "Fontaine high-priority sources",
+          "records": [
+            "src-canticles-of-harmony",
+            "src-furina-character-stories",
+            "src-history-decline-fall-remuria"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "6.1",
+          "title": "Regional identity",
+          "records": [],
+          "status": "needs-coverage-review"
+        },
+        {
+          "section": "6.2",
+          "title": "Xiuhcoatl",
+          "records": [
+            "xiuhcoatl"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "6.3",
+          "title": "Ancient dragon civilization / Natlantea",
+          "records": [
+            "natlantea",
+            "rel-recorded-affiliation-kukulkan-natlantea",
+            "rel-recorded-affiliation-xiuhcoatl-natlantea"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "6.4",
+          "title": "War of Funerary Flame in Natlan",
+          "records": [],
+          "status": "needs-coverage-review"
+        },
+        {
+          "section": "6.5",
+          "title": "Night Kingdom",
+          "records": [
+            "yohualtecuhtin"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "6.6",
+          "title": "Human revival and Phlogiston",
+          "records": [
+            "kukulkan"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "6.7",
+          "title": "Xbalanque",
+          "records": [
+            "xbalanque",
+            "xbalanque-defeats-xiuhcoatl",
+            "rel-cited-for-event-src-natlan-archon-quests-xbalanque-defeats-xiuhcoatl",
+            "rel-cited-for-event-src-natlan-dragon-history-xbalanque-defeats-xiuhcoatl",
+            "rel-participant-xbalanque-xbalanque-defeats-xiuhcoatl",
+            "rel-participant-xiuhcoatl-xbalanque-defeats-xiuhcoatl"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "6.8",
+          "title": "Mortal Pyro Archon succession",
+          "records": [],
+          "status": "needs-coverage-review"
+        },
+        {
+          "section": "6.9",
+          "title": "Och-Kan and Ochkanatlan",
+          "records": [
+            "och-kan",
+            "ochkanatlan",
+            "rel-recorded-affiliation-och-kan-ochkanatlan"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "6.10",
+          "title": "Seven tribes",
+          "records": [],
+          "status": "needs-coverage-review"
+        },
+        {
+          "section": "6.11",
+          "title": "Cataclysm in Natlan",
+          "records": [],
+          "status": "needs-coverage-review"
+        },
+        {
+          "section": "6.12",
+          "title": "Mavuika / present crisis",
+          "records": [
+            "mavuika"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "6.13",
+          "title": "Natlan high-priority sources",
+          "records": [
+            "src-mavuika-character-stories",
+            "src-ochkanatlan-world-quests"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "7.1",
+          "title": "Scope warning",
+          "records": [],
+          "status": "needs-coverage-review"
+        },
+        {
+          "section": "7.2",
+          "title": "Snezhnaya",
+          "records": [],
+          "status": "needs-coverage-review"
+        },
+        {
+          "section": "7.3",
+          "title": "Tsaritsa",
+          "records": [
+            "tsaritsa"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "7.4",
+          "title": "Pierro",
+          "records": [],
+          "status": "needs-coverage-review"
+        },
+        {
+          "section": "7.5",
+          "title": "Nod-Krai",
+          "records": [
+            "nod-krai"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "7.6",
+          "title": "Cataclysm in Nod-Krai",
+          "records": [
+            "nod-krai-cataclysm",
+            "rel-associated-location-nod-krai-cataclysm-nod-krai",
+            "rel-cited-for-event-src-nod-krai-world-quests-nod-krai-cataclysm",
+            "rel-cited-for-event-src-song-of-welkin-moon-nod-krai-cataclysm"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "7.7",
+          "title": "Lightkeepers",
+          "records": [
+            "solovei",
+            "lightkeepers",
+            "rel-recorded-affiliation-solovei-lightkeepers"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "7.8",
+          "title": "Frostmoon Scions",
+          "records": [
+            "frostmoon-scions",
+            "rel-recorded-affiliation-kuutar-frostmoon-scions"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "7.9",
+          "title": "Kuutar",
+          "records": [
+            "kuutar"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "7.10",
+          "title": "Saarelainen and northern history",
+          "records": [],
+          "status": "needs-coverage-review"
+        },
+        {
+          "section": "7.11",
+          "title": "Snezhnaya/Nod-Krai high-priority sources",
+          "records": [
+            "src-nod-krai-world-quests"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "8.1",
+          "title": "Regional identity",
+          "records": [],
+          "status": "needs-coverage-review"
+        },
+        {
+          "section": "8.2",
+          "title": "Eclipse Dynasty",
+          "records": [],
+          "status": "needs-coverage-review"
+        },
+        {
+          "section": "8.3",
+          "title": "King Irmin",
+          "records": [
+            "king-irmin"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "8.4",
+          "title": "Khemia",
+          "records": [
+            "albedo"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "8.5",
+          "title": "Ruin machines",
+          "records": [],
+          "status": "needs-coverage-review"
+        },
+        {
+          "section": "8.6",
+          "title": "Five Sinners",
+          "records": [],
+          "status": "needs-coverage-review"
+        },
+        {
+          "section": "8.7",
+          "title": "Dainsleif",
+          "records": [],
+          "status": "needs-coverage-review"
+        },
+        {
+          "section": "8.8",
+          "title": "Traveler's sibling",
+          "records": [],
+          "status": "needs-coverage-review"
+        },
+        {
+          "section": "8.9",
+          "title": "Fall of Khaenri'ah",
+          "records": [],
+          "status": "needs-coverage-review"
+        },
+        {
+          "section": "8.10",
+          "title": "Curses",
+          "records": [],
+          "status": "needs-coverage-review"
+        },
+        {
+          "section": "8.11",
+          "title": "Abyss Order",
+          "records": [],
+          "status": "needs-coverage-review"
+        },
+        {
+          "section": "8.12",
+          "title": "Khaenri'ah high-priority sources",
+          "records": [
+            "src-albedo-rhinedottir-material"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "9.1",
+          "title": "Dark Sea",
+          "records": [
+            "dark-sea"
+          ],
+          "status": "partial-import-primary-review-pending"
+        },
+        {
+          "section": "9.2",
+          "title": "Defeated and migrating gods",
+          "records": [],
+          "status": "needs-coverage-review"
+        }
+      ]
+    }
+  ]
+}

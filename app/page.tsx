@@ -1,2 +1,2 @@
-import {Archive} from '@/components/archive';
-export default function Home(){return <Archive/>}
+import {PlatformHome} from '@/components/platform-home';
+export default function Home(){return <PlatformHome/>}

@@ -1,0 +1,60 @@
+{
+  "id": "xiao",
+  "kind": "character",
+  "encyclopediaId": "teyvat",
+  "name": {
+    "en": "Xiao",
+    "ru": "Сяо"
+  },
+  "description": {
+    "en": "Also named Alatus; the principal surviving active Yaksha in the present according to the pack. Yaksha history involves the consequences of defeated gods and karmic debt.",
+    "ru": "Также именуется Алатусом; согласно пакету, главный действующий якса, сохранившийся к настоящему времени. История якс связана с последствиями гибели богов и кармическим долгом."
+  },
+  "alternativeNames": [
+    "Alatus",
+    "Алатус"
+  ],
+  "sources": [
+    "src-xiao-character-stories",
+    "src-yaksha-guardian-adepti"
+  ],
+  "demo": false,
+  "citationNeeded": true,
+  "evidenceStatus": "strongly-implied",
+  "relatedEntities": [],
+  "createdInVersion": "v-regional-pack-1",
+  "lastModifiedInVersion": "v-regional-pack-1",
+  "lastReviewedInVersion": "v-regional-pack-1",
+  "reviewStatus": "needs-review",
+  "provenance": {
+    "pack": "teyvat_regions_lore_pack.md",
+    "sections": [
+      "2.9"
+    ],
+    "verification": "pack-only",
+    "localization": "editorial-translation",
+    "notes": {
+      "en": "Research-pack summary; not independently checked against primary game text. Russian text is an editorial translation; official localization and exact source locators require review.",
+      "ru": "Сводка исследовательского пакета без независимой сверки с игровым текстом. Русский текст — редакторский перевод; официальная локализация и точные фрагменты источников требуют проверки."
+    }
+  },
+  "region": "liyue",
+  "titles": [],
+  "affiliations": [],
+  "species": {
+    "en": "Not classified in this import",
+    "ru": "Не классифицировано в этом импорте"
+  },
+  "status": {
+    "en": "Historical record; details need review",
+    "ru": "Историческая запись; детали требуют проверки"
+  },
+  "category": "historical-figure",
+  "eras": [],
+  "biography": {
+    "en": "Also named Alatus; the principal surviving active Yaksha in the present according to the pack. Yaksha history involves the consequences of defeated gods and karmic debt.",
+    "ru": "Также именуется Алатусом; согласно пакету, главный действующий якса, сохранившийся к настоящему времени. История якс связана с последствиями гибели богов и кармическим долгом."
+  },
+  "relatedLocations": [],
+  "relatedTerms": []
+}

@@ -21,5 +21,6 @@
   "reviewStatus": "incomplete",
   "color": "#b58a46",
   "civilizations": [],
-  "organizations": []
+  "organizations": [],
+  "encyclopediaId": "teyvat"
 }

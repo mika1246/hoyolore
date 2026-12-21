@@ -1,0 +1,88 @@
+{
+  "id": "rel-participant-greater-lord-rukkhadevata-rukkhadevata-irminsul-erasure",
+  "kind": "relationship",
+  "encyclopediaId": "teyvat",
+  "name": {
+    "en": "Participant in",
+    "ru": "Участник события"
+  },
+  "relationshipType": {
+    "en": "Participant in",
+    "ru": "Участник события"
+  },
+  "description": {
+    "en": "Greater Lord Rukkhadevata → Rukkhadevata's Irminsul erasure: Participant in.",
+    "ru": "Великий Владыка Рукхадевата → Стирание Рукхадеваты из Ирминсуля: Участник события."
+  },
+  "alternativeNames": [],
+  "sources": [
+    "src-sumeru-aq-ch3-act5",
+    "src-where-boat-of-consciousness-lies"
+  ],
+  "demo": false,
+  "citationNeeded": true,
+  "evidenceStatus": "strongly-implied",
+  "reviewStatus": "needs-review",
+  "relatedEntities": [],
+  "createdInVersion": "v-research-pack-1",
+  "lastModifiedInVersion": "v-research-pack-1",
+  "lastReviewedInVersion": "v-research-pack-1",
+  "introducedInVersion": "v-research-pack-1",
+  "sourceEntity": {
+    "id": "greater-lord-rukkhadevata",
+    "type": "character"
+  },
+  "targetEntity": {
+    "id": "rukkhadevata-irminsul-erasure",
+    "type": "event"
+  },
+  "category": "historical",
+  "categoryLabel": {
+    "en": "Historical associations",
+    "ru": "Исторические связи"
+  },
+  "typeId": "participant",
+  "direction": "directed",
+  "inverseTypeId": "has-participant",
+  "inverseRelationshipType": {
+    "en": "Has participant",
+    "ru": "Участник"
+  },
+  "relationshipStatus": "unknown",
+  "periodIds": [
+    "era-travelers-journey"
+  ],
+  "relatedEventIds": [
+    "rukkhadevata-irminsul-erasure"
+  ],
+  "citations": [
+    {
+      "sourceId": "src-sumeru-aq-ch3-act5",
+      "role": "context"
+    },
+    {
+      "sourceId": "src-where-boat-of-consciousness-lies",
+      "role": "context"
+    }
+  ],
+  "contextualNotes": {
+    "en": "Materialized from the existing rukkhadevata-irminsul-erasure.participants field. This is a documented archive association, pending primary-source review; no duration or stronger certainty is inferred.",
+    "ru": "Выделено из существующего поля rukkhadevata-irminsul-erasure.participants. Это зафиксированная связь архива, ожидающая сверки с первоисточником; длительность и более высокая уверенность не выводятся."
+  },
+  "derivation": {
+    "recordId": "rukkhadevata-irminsul-erasure",
+    "field": "participants"
+  },
+  "provenance": {
+    "pack": "teyvat_core_lore_research_pack.md",
+    "sections": [
+      "27"
+    ],
+    "verification": "pack-only",
+    "localization": "editorial-translation",
+    "notes": {
+      "en": "Imported from the supplied research pack, not independently checked against game transcripts. Russian labels are editorial translations unless supplied by the pack or already established in this archive; exact official localization and game version require review.",
+      "ru": "Импортировано из предоставленного исследовательского пакета; сверка с игровыми текстами не выполнена. Русские названия — редакторский перевод, кроме приведённых в пакете или уже принятых в архиве; официальную локализацию и версию игры нужно проверить."
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "fontaine-prophecy-resolution",
+  "kind": "event",
+  "encyclopediaId": "teyvat",
+  "name": {
+    "en": "Resolution of Fontaine’s prophecy",
+    "ru": "Разрешение пророчества Фонтейна"
+  },
+  "description": {
+    "en": "The flood occurred without the expected dissolution. Focalors died, Neuvillette regained full Authority and Furina was released from her role. Related throne and Authority events retain their existing core records.",
+    "ru": "Наводнение произошло без ожидаемого растворения людей. Фокалорс погибла, Нёвиллет вернул полную власть, а Фурина освободилась от своей роли. Связанные события престола и власти сохраняют существующие базовые записи."
+  },
+  "alternativeNames": [],
+  "sources": [
+    "src-fontaine-aq-masquerade"
+  ],
+  "demo": false,
+  "citationNeeded": true,
+  "evidenceStatus": "strongly-implied",
+  "relatedEntities": [
+    {
+      "type": "event",
+      "id": "restoration-of-hydro-authority"
+    }
+  ],
+  "createdInVersion": "v-regional-pack-1",
+  "lastModifiedInVersion": "v-regional-pack-1",
+  "lastReviewedInVersion": "v-regional-pack-1",
+  "reviewStatus": "needs-review",
+  "provenance": {
+    "pack": "teyvat_regions_lore_pack.md",
+    "sections": [
+      "5.11"
+    ],
+    "verification": "pack-only",
+    "localization": "editorial-translation",
+    "notes": {
+      "en": "Research-pack summary; not independently checked against primary game text. Russian text is an editorial translation; official localization and exact source locators require review.",
+      "ru": "Сводка исследовательского пакета без независимой сверки с игровым текстом. Русский текст — редакторский перевод; официальная локализация и точные фрагменты источников требуют проверки."
+    }
+  },
+  "date": {
+    "type": "relative",
+    "after": "destruction-of-hydro-divine-throne"
+  },
+  "regions": [
+    "fontaine"
+  ],
+  "locations": [],
+  "participants": [
+    "focalors",
+    "furina",
+    "neuvillette"
+  ],
+  "relatedTerms": [],
+  "summary": {
+    "en": "The flood occurred without the expected dissolution. Focalors died, Neuvillette regained full Authority and Furina was released from her role. Related throne and Authority events retain their existing core records.",
+    "ru": "Наводнение произошло без ожидаемого растворения людей. Фокалорс погибла, Нёвиллет вернул полную власть, а Фурина освободилась от своей роли. Связанные события престола и власти сохраняют существующие базовые записи."
+  },
+  "eventType": "regional-history",
+  "era": "era-travelers-journey"
+}

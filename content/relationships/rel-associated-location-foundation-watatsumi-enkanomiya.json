@@ -1,0 +1,86 @@
+{
+  "id": "rel-associated-location-foundation-watatsumi-enkanomiya",
+  "kind": "relationship",
+  "encyclopediaId": "teyvat",
+  "name": {
+    "en": "Associated location",
+    "ru": "Связанное место"
+  },
+  "relationshipType": {
+    "en": "Associated location",
+    "ru": "Связанное место"
+  },
+  "description": {
+    "en": "Foundation of Watatsumi → Enkanomiya: Associated location.",
+    "ru": "Основание Ватацуми → Энканомия: Связанное место."
+  },
+  "alternativeNames": [],
+  "sources": [
+    "src-sangonomiya-chronicles",
+    "src-enkanomiya-world-quests"
+  ],
+  "demo": false,
+  "citationNeeded": true,
+  "evidenceStatus": "approximate",
+  "reviewStatus": "needs-review",
+  "relatedEntities": [],
+  "createdInVersion": "v-regional-pack-1",
+  "lastModifiedInVersion": "v-regional-pack-1",
+  "lastReviewedInVersion": "v-regional-pack-1",
+  "introducedInVersion": "v-regional-pack-1",
+  "sourceEntity": {
+    "id": "foundation-watatsumi",
+    "type": "event"
+  },
+  "targetEntity": {
+    "id": "enkanomiya",
+    "type": "location"
+  },
+  "category": "geography",
+  "categoryLabel": {
+    "en": "Places & geography",
+    "ru": "Места и география"
+  },
+  "typeId": "associated-location",
+  "direction": "directed",
+  "inverseTypeId": "associated-event",
+  "inverseRelationshipType": {
+    "en": "Associated historical event",
+    "ru": "Связанное историческое событие"
+  },
+  "relationshipStatus": "unknown",
+  "periodIds": [],
+  "relatedEventIds": [
+    "foundation-watatsumi"
+  ],
+  "citations": [
+    {
+      "sourceId": "src-sangonomiya-chronicles",
+      "role": "context"
+    },
+    {
+      "sourceId": "src-enkanomiya-world-quests",
+      "role": "context"
+    }
+  ],
+  "contextualNotes": {
+    "en": "Materialized from the existing foundation-watatsumi.locations field. This is a documented archive association, pending primary-source review; no duration or stronger certainty is inferred.",
+    "ru": "Выделено из существующего поля foundation-watatsumi.locations. Это зафиксированная связь архива, ожидающая сверки с первоисточником; длительность и более высокая уверенность не выводятся."
+  },
+  "derivation": {
+    "recordId": "foundation-watatsumi",
+    "field": "locations"
+  },
+  "provenance": {
+    "pack": "teyvat_regions_lore_pack.md",
+    "sections": [
+      "3.4"
+    ],
+    "verification": "pack-only",
+    "localization": "editorial-translation",
+    "notes": {
+      "en": "Research-pack summary; not independently checked against primary game text. Russian text is an editorial translation; official localization and exact source locators require review.",
+      "ru": "Сводка исследовательского пакета без независимой сверки с игровым текстом. Русский текст — редакторский перевод; официальная локализация и точные фрагменты источников требуют проверки."
+    }
+  }
+}

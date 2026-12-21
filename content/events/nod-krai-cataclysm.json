@@ -1,0 +1,57 @@
+{
+  "id": "nod-krai-cataclysm",
+  "kind": "event",
+  "encyclopediaId": "teyvat",
+  "name": {
+    "en": "Cataclysm in Nod-Krai",
+    "ru": "Катаклизм в Нод-Крае"
+  },
+  "description": {
+    "en": "The supplied snapshot associates early Abyssal corruption and the Wild Hunt with the northern Cataclysm. Exact current-source verification remains pending.",
+    "ru": "Предоставленный снимок связывает раннее заражение Бездной и Дикую охоту с северным Катаклизмом. Проверка точных актуальных источников ожидается."
+  },
+  "alternativeNames": [],
+  "sources": [
+    "src-song-of-welkin-moon",
+    "src-nod-krai-world-quests"
+  ],
+  "demo": false,
+  "citationNeeded": true,
+  "evidenceStatus": "approximate",
+  "relatedEntities": [],
+  "createdInVersion": "v-regional-pack-1",
+  "lastModifiedInVersion": "v-regional-pack-1",
+  "lastReviewedInVersion": "v-regional-pack-1",
+  "reviewStatus": "needs-review",
+  "provenance": {
+    "pack": "teyvat_regions_lore_pack.md",
+    "sections": [
+      "7.6"
+    ],
+    "verification": "pack-only",
+    "localization": "editorial-translation",
+    "notes": {
+      "en": "Research-pack summary; not independently checked against primary game text. Russian text is an editorial translation; official localization and exact source locators require review.",
+      "ru": "Сводка исследовательского пакета без независимой сверки с игровым текстом. Русский текст — редакторский перевод; официальная локализация и точные фрагменты источников требуют проверки."
+    }
+  },
+  "date": {
+    "type": "relative",
+    "during": "cataclysm"
+  },
+  "regions": [
+    "snezhnaya"
+  ],
+  "locations": [
+    "nod-krai"
+  ],
+  "participants": [],
+  "relatedTerms": [],
+  "summary": {
+    "en": "The supplied snapshot associates early Abyssal corruption and the Wild Hunt with the northern Cataclysm. Exact current-source verification remains pending.",
+    "ru": "Предоставленный снимок связывает раннее заражение Бездной и Дикую охоту с северным Катаклизмом. Проверка точных актуальных источников ожидается."
+  },
+  "eventType": "regional-history",
+  "era": "era-cataclysm",
+  "parentEvent": "cataclysm"
+}

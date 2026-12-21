@@ -44,5 +44,6 @@
     "ru": "Точные механизмы и происхождение проклятий требуют разбора отдельных источников; разные происхождение и последствия нельзя свести к одному объяснению."
   },
   "introducedInVersion": "v-research-pack-1",
-  "status": "disputed"
+  "status": "disputed",
+  "encyclopediaId": "teyvat"
 }

@@ -21,5 +21,6 @@
   "reviewStatus": "incomplete",
   "version": "demo-1",
   "order": 1,
-  "status": "demo"
+  "status": "demo",
+  "encyclopediaId": "teyvat"
 }

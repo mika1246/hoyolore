@@ -45,5 +45,31 @@
     "en": "Hydro Archon within the later divine order, not the Sovereign",
     "ru": "Архонт Гидро в позднем божественном порядке, не Владыка"
   },
-  "introducedInVersion": "v-research-pack-1"
+  "introducedInVersion": "v-research-pack-1",
+  "encyclopediaId": "teyvat",
+  "category": "political",
+  "categoryLabel": {
+    "en": "Political relationships",
+    "ru": "Политические отношения"
+  },
+  "typeId": "archon-authority",
+  "direction": "directed",
+  "relationshipStatus": "unknown",
+  "periodIds": [],
+  "relatedEventIds": [],
+  "citations": [
+    {
+      "sourceId": "src-fontaine-aq-masquerade",
+      "role": "context"
+    }
+  ],
+  "contextualNotes": {
+    "en": "Existing evidence classification is preserved. Source passages and relationship duration require review unless explicitly documented.",
+    "ru": "Существующая оценка доказательств сохранена. Фрагменты источников и длительность связи требуют проверки, если они явно не установлены."
+  },
+  "inverseRelationshipType": {
+    "en": "Associated with a Hydro Archon, not the Sovereign",
+    "ru": "Связано с Архонтом Гидро, а не Владыкой"
+  },
+  "inverseTypeId": "inverse-archon-authority"
 }

@@ -42,5 +42,6 @@
     "ru": "Полная природа ложного неба не выяснена. Лунные описания не дают завершённой космологической модели."
   },
   "introducedInVersion": "v-research-pack-1",
-  "status": "disputed"
+  "status": "disputed",
+  "encyclopediaId": "teyvat"
 }

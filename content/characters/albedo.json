@@ -1,0 +1,56 @@
+{
+  "id": "albedo",
+  "kind": "character",
+  "encyclopediaId": "teyvat",
+  "name": {
+    "en": "Albedo",
+    "ru": "Альбедо"
+  },
+  "description": {
+    "en": "A surviving product or heir of Khemia linked to Rhinedottir. This import limits biography to the supplied regional research.",
+    "ru": "Сохранившееся творение или наследник Кхемии, связанный с Райндоттир. Биография ограничена предоставленным региональным исследованием."
+  },
+  "alternativeNames": [],
+  "sources": [
+    "src-albedo-rhinedottir-material"
+  ],
+  "demo": false,
+  "citationNeeded": true,
+  "evidenceStatus": "strongly-implied",
+  "relatedEntities": [],
+  "createdInVersion": "v-regional-pack-1",
+  "lastModifiedInVersion": "v-regional-pack-1",
+  "lastReviewedInVersion": "v-regional-pack-1",
+  "reviewStatus": "needs-review",
+  "provenance": {
+    "pack": "teyvat_regions_lore_pack.md",
+    "sections": [
+      "8.4"
+    ],
+    "verification": "pack-only",
+    "localization": "editorial-translation",
+    "notes": {
+      "en": "Research-pack summary; not independently checked against primary game text. Russian text is an editorial translation; official localization and exact source locators require review.",
+      "ru": "Сводка исследовательского пакета без независимой сверки с игровым текстом. Русский текст — редакторский перевод; официальная локализация и точные фрагменты источников требуют проверки."
+    }
+  },
+  "region": "mondstadt",
+  "titles": [],
+  "affiliations": [],
+  "species": {
+    "en": "Not classified in this import",
+    "ru": "Не классифицировано в этом импорте"
+  },
+  "status": {
+    "en": "Historical record; details need review",
+    "ru": "Историческая запись; детали требуют проверки"
+  },
+  "category": "historical-figure",
+  "eras": [],
+  "biography": {
+    "en": "A surviving product or heir of Khemia linked to Rhinedottir. This import limits biography to the supplied regional research.",
+    "ru": "Сохранившееся творение или наследник Кхемии, связанный с Райндоттир. Биография ограничена предоставленным региональным исследованием."
+  },
+  "relatedLocations": [],
+  "relatedTerms": []
+}

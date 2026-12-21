@@ -1,62 +1,67 @@
-# Teyvat — The Historical Archive
+# HoyoLore
 
-A bilingual English–Russian encyclopedia MVP with one structured content graph, a cross-region chronology, a synchronized schematic historical map, and a local patch-review workspace.
+A bilingual English/Russian research platform with three independent HoYoverse lore encyclopedias:
 
-**All initial records are explicitly labeled demonstrations.** This is not a verified lore database. No canonical dates, borders, original citations, or game source URLs are fabricated. The sample source is a labeled workflow worksheet, not game evidence.
+- Genshin Impact / Teyvat: `/teyvat`
+- Honkai: Star Rail: `/star-rail`
+- Honkai Impact 3rd: `/honkai-impact`
+
+The homepage at `/` links to each universe. Shared configuration, templates, collection-scoped search, directories and timelines keep content and chronologies independent. The two Honkai collections currently have localized empty states and no fabricated entries.
+
+Teyvat contains 342 structured records, including 19 clearly labeled architecture demos. All 220 previous records and stable identifiers are preserved. Research-pack records retain source references, evidence levels, uncertainty and primary-text review notices. Pack-only content is not independently verified canon. New regional RU prose is marked as editorial translation; the additional prewritten Enkanomiya pack remains pending schema mapping and source review.
 
 ## Run locally
 
-Requires Node 22.13+ and npm.
+Node >=22.13.0 and npm are required.
 
 ```sh
-npm install
+npm ci
 npm run dev
 ```
 
-Open the Local URL printed by the server (normally http://localhost:3000). Keep the server running while using the app. Production: `npm run build`, then `npm start`.
+The starter's vinext runtime remains available: `npm run build`, then `npm start`. For standard Next.js / Render Node hosting:
 
-## Included
+```sh
+npm run build:render
+npm run start:render
+```
 
-- Stable language-independent routes, EN/RU UI, names and aliases searchable in both languages.
-- Home, Characters, Regions, Terminology, Locations, Sources and reusable article routes.
-- Typed Character, Region, Location, Term, HistoricalEvent, Relationship, Source, Claim, Era, GameVersion, TerritoryState and MapGeometry records.
-- One event dataset feeding regional timeline lanes, readable lists, map markers, search and articles.
-- Shared time/era/region/evidence state across chronology and map, preserved for the browser session.
-- Exact, approximate, range, before/after, relative and unknown dates. Undated records never receive made-up numeric coordinates.
-- Fictional 0–10000 SVG map, keyboard-accessible markers, pan/zoom, location existence, territory visibility and confidence styles.
-- Evidence badges, source references, missing-citation audit, claims and supersession links.
-- `/admin/updates`: source processing, dependency impact, stale-content review, citation gaps and exportable local review decisions.
-- Runtime content validation, patch reports, review import, authoring templates and focused integrity tests.
+Both builds work without Supabase credentials. No GitHub push or deployment is performed by these scripts.
 
 ## Architecture
 
-JSON is portable, diffable and simple for one editor, with one file per entity and no duplicated translations. `content/` is authoritative. `scripts/content.mjs` generates the application index before dev/build; run `npm run index-content` after edits during a running dev session. Application logic is in `lib/`; readable pages and visualization are separated in `components/`. `lib/schema.ts` defines the data model. `lib/validation.ts` validates untrusted JSON at runtime.
+`content/` remains authoritative: one JSON file per record, stable language-independent IDs, explicit encyclopedia ownership, bilingual content, source/claim relationships and uncertain chronology. `scripts/content.mjs` generates the local bundle before development/build. `lib/encyclopedias.ts` centralizes identity, routes, themes, locales and features. `components/collection.tsx` supplies scoped data to shared components. Old public archive URLs permanently redirect under `/teyvat`, preserving queries.
 
-Next.js App Router APIs + React + TypeScript run through the Sites starter's vinext/Vite adapter, with Cloudflare-compatible output. This preserves the provided hosting structure. No database is required. Device-local language/review preferences use browser storage through React's external-store interface; canonical reviews require export/import into JSON.
+Timeline dates support BP dates for Teyvat and explicitly named independent calendars, exact/approximate/range/relative/unknown precision, uncertain ordering, source references, conflicting accounts and dating basis. Non-Teyvat calendars are displayed separately without invented conversions. `/teyvat/map` is reserved for future historical cartography; Honkai has no map pages or map navigation.
 
-Source mentions and claim subjects seed impact analysis; reverse references find dependent entries. Versions use numeric ordering. Human review remains authoritative. Maintenance actions do not rewrite lore. The map uses one canonical coordinate frame independent of asset pixel resolution, and does not use real-world GIS.
+The optional Supabase mirror uses a versioned Postgres migration, typed scoped foreign keys, localized fields, chronology and atomic idempotent imports. Published-only RLS permits public reads and denies public writes. Production reads are opt-in and fall back to validated files on errors or parity mismatch. **Hosted Supabase is not connected or tested yet.** See [Supabase setup](docs/SUPABASE_SETUP.md) for local environment and Render configuration.
 
 ## Commands
 
 | Command | Purpose |
 | --- | --- |
-| `npm run dev` | Start local app; index content first |
-| `npm run index-content` | Refresh data bundle during development |
-| `npm run new-record -- event my-event` | Create an incomplete scaffold without overwriting |
-| `npm run validate-content` | Validate references, localization, dates, versions and geometry |
-| `npm run patch-report -- demo-2` | Report new sources, impacted entries and review gaps |
-| `npm run apply-review -- review-decisions.json` | Apply exported browser decisions to canonical JSON |
-| `npm test` | Run knowledge-model regression tests |
-| `npm run lint` | ESLint |
+| `npm run index-content` | Refresh the file bundle |
+| `npm run validate-content` | Validate schema, references, ownership, dates and localization |
+| `npm test` | Knowledge and actual local PostgreSQL migration/import/RLS tests |
+| `npm run test:e2e` | Browser/HTTP checks against a built standard Next.js server on port 3100 |
 | `npm run typecheck` | TypeScript |
-| `npm run build` | Production build |
+| `npm run lint` | ESLint |
+| `npm run import-regional` | Preview additive regional pack import |
+| `npm run import-regional -- --apply` | Add absent regional IDs without overwriting existing lore |
+| `npm run audit-content` | Generate source index and research coverage report |
+| `npm run db:import -- teyvat --dry-run` | Validate and preview deterministic Supabase import |
+| `npm run db:import -- teyvat --apply` | Import atomically using local server-only credentials |
+| `npm run db:verify` | Public read-only hosted connection and full parity checks |
+| `npm run patch-report -- VERSION_ID` | Review dependency impact |
+| `npm run apply-review -- review-decisions.json` | Apply exported reviews to local canonical files |
+| `npm run new-record -- event my-event` | Create an incomplete authoring scaffold |
 
-Citation and review warnings in demonstration content are expected; structural errors are not.
+Browser tests require Chromium (`npx playwright install chromium` if unavailable). Build with `npm run build:render` before running them. Citation/review warnings are expected; structural errors are not.
 
-## Authoring
+## Development handoff
 
-See [the full authoring guide](docs/authoring.md) for every entity type, date examples, citations, uncertain claims, supersession, map replacement, new versions and the complete patch workflow. See [verification notes](docs/verification.md) for checks and limitations.
+Read [persistent progress](docs/DEVELOPMENT_PROGRESS.md) before continuing. [Source coverage](docs/SOURCE_COVERAGE.md) and [machine-readable section coverage](docs/research-coverage.json) document integrated material and outstanding review. [Authoring guide](docs/authoring.md) describes the existing record/review workflow.
 
-## Deferred
+Remaining external work: configure Supabase, apply the migration, import and validate hosted parity before enabling database reads. Remaining research work: primary-text passages, source applicability, official localizations, exact northern version metadata and further enrichment. Interactive maps and advanced visualizations belong to future phases.
 
-Actual researched lore, licensed map artwork, relationship graph visualization, automatic source ingestion, authentication, cloud editing and a database. The local index is suitable for an MVP; a large corpus should migrate loading/search behind the same stable entity schema. The unauthenticated maintenance page stores only browser-local decisions and exposes no server write endpoint.
+Entity relationship and dynamic chronology authoring: [docs/RELATIONSHIPS_AND_TIMELINE.md](docs/RELATIONSHIPS_AND_TIMELINE.md). Preview additive archive normalization with `npm run normalize-relationships`; applying requires `-- --apply`. Both Supabase migrations are required for normalized bidirectional queries.

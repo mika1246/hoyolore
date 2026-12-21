@@ -21,5 +21,6 @@
   "reviewStatus": "incomplete",
   "version": "research-pack-1",
   "order": 100,
-  "status": "research-batch"
+  "status": "research-batch",
+  "encyclopediaId": "teyvat"
 }

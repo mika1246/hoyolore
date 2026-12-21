@@ -40,5 +40,43 @@
       "en": "Imported from the supplied research pack, not independently checked against game transcripts. Russian labels are editorial translations unless supplied by the pack or already established in this archive; exact official localization and game version require review.",
       "ru": "Импортировано из предоставленного исследовательского пакета; сверка с игровыми текстами не выполнена. Русские названия — редакторский перевод, кроме приведённых в пакете или уже принятых в архиве; официальную локализацию и версию игры нужно проверить."
     }
-  }
+  },
+  "encyclopediaId": "teyvat",
+  "sourceEntity": {
+    "id": "rhinedottir",
+    "type": "character"
+  },
+  "targetEntity": {
+    "id": "durin",
+    "type": "character"
+  },
+  "category": "historical",
+  "categoryLabel": {
+    "en": "Historical associations",
+    "ru": "Исторические связи"
+  },
+  "typeId": "creator",
+  "direction": "directed",
+  "relationshipStatus": "unknown",
+  "periodIds": [],
+  "relatedEventIds": [],
+  "citations": [
+    {
+      "sourceId": "src-durin-dragonspine-material",
+      "role": "context"
+    },
+    {
+      "sourceId": "src-dainsleif-archon-quests",
+      "role": "context"
+    }
+  ],
+  "contextualNotes": {
+    "en": "Existing evidence classification is preserved. Source passages and relationship duration require review unless explicitly documented.",
+    "ru": "Существующая оценка доказательств сохранена. Фрагменты источников и длительность связи требуют проверки, если они явно не установлены."
+  },
+  "inverseRelationshipType": {
+    "en": "Creation of",
+    "ru": "Создание"
+  },
+  "inverseTypeId": "inverse-creator"
 }

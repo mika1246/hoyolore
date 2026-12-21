@@ -28,5 +28,6 @@
     "ru": "Это учебное утверждение показывает отслеживание важных интерпретаций. Оно не утверждает фактов лора."
   },
   "introducedInVersion": "demo-2",
-  "status": "current"
+  "status": "current",
+  "encyclopediaId": "teyvat"
 }

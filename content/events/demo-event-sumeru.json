@@ -39,5 +39,6 @@
     "ru": "Пример связи исторического события с общим понятием."
   },
   "era": "demo-era",
-  "eventType": "research"
+  "eventType": "research",
+  "encyclopediaId": "teyvat"
 }

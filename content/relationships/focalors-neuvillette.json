@@ -39,5 +39,44 @@
       "en": "Imported from the supplied research pack, not independently checked against game transcripts. Russian labels are editorial translations unless supplied by the pack or already established in this archive; exact official localization and game version require review.",
       "ru": "Импортировано из предоставленного исследовательского пакета; сверка с игровыми текстами не выполнена. Русские названия — редакторский перевод, кроме приведённых в пакете или уже принятых в архиве; официальную локализацию и версию игры нужно проверить."
     }
-  }
+  },
+  "encyclopediaId": "teyvat",
+  "sourceEntity": {
+    "id": "focalors",
+    "type": "character"
+  },
+  "targetEntity": {
+    "id": "neuvillette",
+    "type": "character"
+  },
+  "category": "historical",
+  "categoryLabel": {
+    "en": "Historical associations",
+    "ru": "Исторические связи"
+  },
+  "typeId": "restored-authority",
+  "direction": "directed",
+  "relationshipStatus": "unknown",
+  "periodIds": [
+    "era-travelers-journey"
+  ],
+  "relatedEventIds": [
+    "destruction-of-hydro-divine-throne",
+    "restoration-of-hydro-authority"
+  ],
+  "citations": [
+    {
+      "sourceId": "src-fontaine-aq-focalors-climax",
+      "role": "context"
+    }
+  ],
+  "contextualNotes": {
+    "en": "Existing evidence classification is preserved. Source passages and relationship duration require review unless explicitly documented.",
+    "ru": "Существующая оценка доказательств сохранена. Фрагменты источников и длительность связи требуют проверки, если они явно не установлены."
+  },
+  "inverseRelationshipType": {
+    "en": "Received Hydro Authority through destruction of the Divine Throne",
+    "ru": "Получил Прерогативу Гидро через разрушение Божественного Престола"
+  },
+  "inverseTypeId": "inverse-restored-authority"
 }

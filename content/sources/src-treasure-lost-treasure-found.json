@@ -1,0 +1,69 @@
+{
+  "id": "src-treasure-lost-treasure-found",
+  "kind": "source",
+  "encyclopediaId": "teyvat",
+  "name": {
+    "en": "Treasure Lost, Treasure Found",
+    "ru": "Сокровища и исследования"
+  },
+  "description": {
+    "en": "Primary material named by the regional research pack. Exact passage and applicability must be checked before treating linked claims as verified.",
+    "ru": "Первоисточник, названный в региональном исследовании. Точный фрагмент и применимость нужно проверить до подтверждения связанных утверждений."
+  },
+  "alternativeNames": [],
+  "sources": [],
+  "demo": false,
+  "citationNeeded": true,
+  "evidenceStatus": "strongly-implied",
+  "relatedEntities": [],
+  "createdInVersion": "v-regional-pack-1",
+  "lastModifiedInVersion": "v-regional-pack-1",
+  "lastReviewedInVersion": "v-regional-pack-1",
+  "reviewStatus": "needs-review",
+  "provenance": {
+    "pack": "teyvat_regions_lore_pack.md",
+    "sections": [
+      "2.15"
+    ],
+    "verification": "pack-only",
+    "localization": "editorial-translation",
+    "notes": {
+      "en": "Research-pack summary; not independently checked against primary game text. Russian text is an editorial translation; official localization and exact source locators require review.",
+      "ru": "Сводка исследовательского пакета без независимой сверки с игровым текстом. Русский текст — редакторский перевод; официальная локализация и точные фрагменты источников требуют проверки."
+    }
+  },
+  "sourceType": "World Quest",
+  "gameVersion": "v-source-undated",
+  "introducedInVersion": "v-regional-pack-1",
+  "notes": {
+    "en": "Research-pack summary; not independently checked against primary game text. Russian text is an editorial translation; official localization and exact source locators require review.",
+    "ru": "Сводка исследовательского пакета без независимой сверки с игровым текстом. Русский текст — редакторский перевод; официальная локализация и точные фрагменты источников требуют проверки."
+  },
+  "mentions": [
+    {
+      "type": "location",
+      "id": "guili-plains"
+    },
+    {
+      "type": "location",
+      "id": "liyue-harbor"
+    },
+    {
+      "type": "civilization",
+      "id": "guili-assembly"
+    },
+    {
+      "type": "event",
+      "id": "fall-of-guili-assembly"
+    },
+    {
+      "type": "event",
+      "id": "foundation-liyue-harbor"
+    },
+    {
+      "type": "claim",
+      "id": "claim-guili-arrival-order"
+    }
+  ],
+  "processingStatus": "unprocessed"
+}

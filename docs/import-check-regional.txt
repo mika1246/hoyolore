@@ -1,0 +1,647 @@
+
+> teyvat-historical-archive@0.1.0 validate-content
+> tsx scripts/validate.ts
+
+Indexed 342 content records.
+WARNING content/characters/albedo.json
+  Citation needed
+WARNING content/characters/amos.json
+  Citation needed
+WARNING content/characters/andrius.json
+  Citation needed
+WARNING content/characters/aria.json
+  Citation needed
+WARNING content/characters/bosacius.json
+  Citation needed
+WARNING content/characters/canon.json
+  Citation needed
+WARNING content/characters/chiyo.json
+  Citation needed
+WARNING content/characters/dainsleif.json
+  Citation needed
+WARNING content/characters/decarabian.json
+  Citation needed
+WARNING content/characters/diluc.json
+  Citation needed
+WARNING content/characters/durin.json
+  Citation needed
+WARNING content/characters/dvalin.json
+  Citation needed
+WARNING content/characters/focalors.json
+  Citation needed
+WARNING content/characters/furina.json
+  Citation needed
+WARNING content/characters/guizhong.json
+  Citation needed
+WARNING content/characters/havria.json
+  Citation needed
+WARNING content/characters/hroptatyr.json
+  Citation needed
+WARNING content/characters/jean.json
+  Citation needed
+WARNING content/characters/kanna-kapatcir.json
+  Citation needed
+WARNING content/characters/king-irmin.json
+  Citation needed
+WARNING content/characters/kitsune-saiguu.json
+  Citation needed
+WARNING content/characters/kukulkan.json
+  Citation needed
+WARNING content/characters/kuutar.json
+  Citation needed
+WARNING content/characters/liloupar.json
+  Citation needed
+WARNING content/characters/marchosius.json
+  Citation needed
+WARNING content/characters/mavuika.json
+  Citation needed
+WARNING content/characters/nameless-bard.json
+  Citation needed
+WARNING content/characters/neuvillette.json
+  Citation needed
+WARNING content/characters/nibelung.json
+  Citation needed
+WARNING content/characters/och-kan.json
+  Citation needed
+WARNING content/characters/orobashi.json
+  Citation needed
+WARNING content/characters/osial.json
+  Citation needed
+WARNING content/characters/pierro.json
+  Citation needed
+WARNING content/characters/remus.json
+  Citation needed
+WARNING content/characters/rerir.json
+  Citation needed
+WARNING content/characters/rhinedottir.json
+  Citation needed
+WARNING content/characters/ronova.json
+  Citation needed
+WARNING content/characters/ruler-of-life.json
+  Citation needed
+WARNING content/characters/ruu.json
+  Citation needed
+WARNING content/characters/saarelainen.json
+  Citation needed
+WARNING content/characters/solovei.json
+  Citation needed
+WARNING content/characters/sonnet.json
+  Citation needed
+WARNING content/characters/surtalogi.json
+  Citation needed
+WARNING content/characters/sustainer-of-heavenly-principles.json
+  Citation needed
+WARNING content/characters/traveler-sibling.json
+  Citation needed
+WARNING content/characters/tsaritsa.json
+  Citation needed
+WARNING content/characters/vanessa.json
+  Citation needed
+WARNING content/characters/vedrfolnir.json
+  Citation needed
+WARNING content/characters/venti.json
+  Citation needed
+WARNING content/characters/xbalanque.json
+  Citation needed
+WARNING content/characters/xiao.json
+  Citation needed
+WARNING content/characters/xiuhcoatl.json
+  Citation needed
+WARNING content/characters/yohualtecuhtin.json
+  Citation needed
+WARNING content/characters/zhongli.json
+  Citation needed
+WARNING content/civilizations/ay-khanoum.json
+  Citation needed
+WARNING content/civilizations/guili-assembly.json
+  Citation needed
+WARNING content/civilizations/gurabad.json
+  Citation needed
+WARNING content/civilizations/natlantea.json
+  Citation needed
+WARNING content/civilizations/ochkanatlan.json
+  Citation needed
+WARNING content/civilizations/remuria.json
+  Citation needed
+WARNING content/claims/claim-four-winds-changing-titles.json
+  Citation needed
+WARNING content/claims/claim-guili-arrival-order.json
+  Citation needed
+WARNING content/claims/claim-guizhong-death-cause.json
+  Citation needed
+WARNING content/claims/claim-hydro-authority-returned-to-neuvillette.json
+  Citation needed
+WARNING content/claims/claim-natlan-ley-lines-damaged-ancient-war.json
+  Citation needed
+WARNING content/claims/claim-rex-lapis-staged-death.json
+  Citation needed
+WARNING content/claims/claim-unresolved-cataclysm-causality.json
+  Citation needed
+WARNING content/claims/claim-unresolved-celestia-heavenly.json
+  Citation needed
+WARNING content/claims/claim-unresolved-false-sky.json
+  Citation needed
+WARNING content/claims/claim-unresolved-khaenriahn-curses.json
+  Citation needed
+WARNING content/claims/claim-unresolved-lunar-order.json
+  Citation needed
+WARNING content/claims/claim-unresolved-nibelung-descender.json
+  Citation needed
+WARNING content/claims/demo-claim.json
+  Citation needed
+WARNING content/eras/demo-era.json
+  Citation needed
+WARNING content/eras/desert-vassal-states-era.json
+  Citation needed
+WARNING content/eras/era-age-of-the-seven.json
+  Citation needed
+WARNING content/eras/era-archon-war.json
+  Citation needed
+WARNING content/eras/era-cataclysm.json
+  Citation needed
+WARNING content/eras/era-post-cataclysm.json
+  Citation needed
+WARNING content/eras/era-travelers-journey.json
+  Citation needed
+WARNING content/eras/era-war-of-funerary-flame.json
+  Citation needed
+WARNING content/eras/mondstadt-aristocratic-era.json
+  Citation needed
+WARNING content/events/ancient-lunar-catastrophe.json
+  Citation needed
+WARNING content/events/archon-war-end.json
+  Citation needed
+WARNING content/events/archon-war.json
+  Citation needed
+WARNING content/events/cataclysm.json
+  Citation needed
+WARNING content/events/chasm-cataclysm-battle.json
+  Citation needed
+WARNING content/events/creation-of-night-kingdom.json
+  Citation needed
+WARNING content/events/death-of-havria.json
+  Citation needed
+WARNING content/events/death-of-orobashi.json
+  Citation needed
+WARNING content/events/demo-event-inazuma.json
+  Citation needed
+WARNING content/events/demo-event-liyue.json
+  Citation needed
+WARNING content/events/demo-event-mondstadt.json
+  Citation needed
+WARNING content/events/demo-event-sumeru.json
+  Citation needed
+WARNING content/events/demo-undated.json
+  Citation needed
+WARNING content/events/destruction-of-hydro-divine-throne.json
+  Citation needed
+WARNING content/events/durin-attack-on-mondstadt.json
+  Citation needed
+WARNING content/events/dvalin-stormterror-crisis.json
+  Citation needed
+WARNING content/events/fall-of-enkanomiya.json
+  Citation needed
+WARNING content/events/fall-of-guili-assembly.json
+  Citation needed
+WARNING content/events/fall-of-khaenriah.json
+  Citation needed
+WARNING content/events/fall-of-remuria.json
+  Citation needed
+WARNING content/events/fontaine-prophecy-resolution.json
+  Citation needed
+WARNING content/events/foundation-liyue-harbor.json
+  Citation needed
+WARNING content/events/foundation-modern-mondstadt.json
+  Citation needed
+WARNING content/events/foundation-watatsumi.json
+  Citation needed
+WARNING content/events/natlan-cataclysm-invasion.json
+  Citation needed
+WARNING content/events/natlan-ley-line-destruction.json
+  Citation needed
+WARNING content/events/nod-krai-cataclysm.json
+  Citation needed
+WARNING content/events/old-mondstadt-rebellion.json
+  Citation needed
+WARNING content/events/osial-modern-return.json
+  Citation needed
+WARNING content/events/restoration-of-hydro-authority.json
+  Citation needed
+WARNING content/events/rex-lapis-retirement-crisis.json
+  Citation needed
+WARNING content/events/sealing-of-osial.json
+  Citation needed
+WARNING content/events/tsurumi-thunderbird-destruction.json
+  Citation needed
+WARNING content/events/vanessa-rebellion.json
+  Citation needed
+WARNING content/events/war-of-funerary-flame.json
+  Citation needed
+WARNING content/events/xbalanque-defeats-xiuhcoatl.json
+  Citation needed
+WARNING content/factions/four-winds.json
+  Citation needed
+WARNING content/factions/frostmoon-scions.json
+  Citation needed
+WARNING content/factions/gunnhildr-clan.json
+  Citation needed
+WARNING content/factions/knights-of-favonius.json
+  Citation needed
+WARNING content/factions/lawrence-clan.json
+  Citation needed
+WARNING content/factions/lightkeepers.json
+  Citation needed
+WARNING content/factions/sumeru-akademiya.json
+  Citation needed
+WARNING content/factions/yakshas.json
+  Citation needed
+WARNING content/locations/dark-sea.json
+  Citation needed
+WARNING content/locations/demo-inazuma.json
+  Citation needed
+WARNING content/locations/demo-liyue.json
+  Citation needed
+WARNING content/locations/demo-mondstadt.json
+  Citation needed
+WARNING content/locations/demo-sumeru.json
+  Citation needed
+WARNING content/locations/dragonspine.json
+  Citation needed
+WARNING content/locations/enkanomiya.json
+  Citation needed
+WARNING content/locations/guili-plains.json
+  Citation needed
+WARNING content/locations/guyun-stone-forest.json
+  Citation needed
+WARNING content/locations/liyue-harbor.json
+  Citation needed
+WARNING content/locations/mondstadt-city.json
+  Citation needed
+WARNING content/locations/night-kingdom.json
+  Citation needed
+WARNING content/locations/nod-krai.json
+  Citation needed
+WARNING content/locations/old-mondstadt.json
+  Citation needed
+WARNING content/locations/sal-vindagnyr.json
+  Citation needed
+WARNING content/locations/seirai-island.json
+  Citation needed
+WARNING content/locations/the-chasm.json
+  Citation needed
+WARNING content/locations/tsurumi-island.json
+  Citation needed
+WARNING content/locations/watatsumi-island.json
+  Citation needed
+WARNING content/map/territories/demo-territory.json
+  Citation needed
+WARNING content/regions/khaenriah.json
+  Citation needed
+WARNING content/regions/liyue.json
+  Citation needed
+WARNING content/regions/mondstadt.json
+  Citation needed
+WARNING content/regions/natlan.json
+  Citation needed
+WARNING content/regions/snezhnaya.json
+  Citation needed
+WARNING content/relationships/demo-venti-dvalin.json
+  Citation needed
+WARNING content/relationships/deshret-nabu-cooperation.json
+  Citation needed
+WARNING content/relationships/deshret-rukkhadevata-cooperation.json
+  Citation needed
+WARNING content/relationships/focalors-neuvillette.json
+  Citation needed
+WARNING content/relationships/guizhong-morax-alliance.json
+  Citation needed
+WARNING content/relationships/morax-osial-conflict.json
+  Citation needed
+WARNING content/relationships/nibelung-heavenly.json
+  Citation needed
+WARNING content/relationships/rhinedottir-durin.json
+  Citation needed
+WARNING content/relationships/rhinedottir-sinners.json
+  Citation needed
+WARNING content/relationships/ronova-shades.json
+  Citation needed
+WARNING content/relationships/rukkhadevata-nabu-cooperation.json
+  Citation needed
+WARNING content/relationships/venti-dvalin-defense-of-mondstadt.json
+  Citation needed
+WARNING content/relationships/venti-nameless-bard-appearance.json
+  Citation needed
+WARNING content/sources/src-albedo-rhinedottir-material.json
+  Citation needed
+WARNING content/sources/src-amos-bow.json
+  Citation needed
+WARNING content/sources/src-apocalypse-lost.json
+  Citation needed
+WARNING content/sources/src-canticles-of-harmony.json
+  Citation needed
+WARNING content/sources/src-chenyu-vale-world-quests.json
+  Citation needed
+WARNING content/sources/src-chiyo-texts.json
+  Citation needed
+WARNING content/sources/src-dainsleif-archon-quests.json
+  Citation needed
+WARNING content/sources/src-dirge-of-bilqis.json
+  Citation needed
+WARNING content/sources/src-durin-dragonspine-material.json
+  Citation needed
+WARNING content/sources/src-dvalin-venti-story-material.json
+  Citation needed
+WARNING content/sources/src-elegy-for-the-end.json
+  Citation needed
+WARNING content/sources/src-enkanomiya-world-quests.json
+  Citation needed
+WARNING content/sources/src-fontaine-aq-focalors-climax.json
+  Citation needed
+WARNING content/sources/src-furina-character-stories.json
+  Citation needed
+WARNING content/sources/src-gilded-dreams.json
+  Citation needed
+WARNING content/sources/src-gunnhildr-biography.json
+  Citation needed
+WARNING content/sources/src-hakushin-kitsune-saiguu-texts.json
+  Citation needed
+WARNING content/sources/src-history-decline-fall-remuria.json
+  Citation needed
+WARNING content/sources/src-liyue-archon-quest.json
+  Citation needed
+WARNING content/sources/src-luna-series-material.json
+  Citation needed
+WARNING content/sources/src-mavuika-character-stories.json
+  Citation needed
+WARNING content/sources/src-memory-of-dust.json
+  Citation needed
+WARNING content/sources/src-moonchase-stove-god.json
+  Citation needed
+WARNING content/sources/src-narzissenkreuz-world-quest.json
+  Citation needed
+WARNING content/sources/src-natlan-archon-quests.json
+  Citation needed
+WARNING content/sources/src-natlan-dragon-history.json
+  Citation needed
+WARNING content/sources/src-night-kingdom-dialogue.json
+  Citation needed
+WARNING content/sources/src-nod-krai-world-quests.json
+  Citation needed
+WARNING content/sources/src-ochkanatlan-world-quests.json
+  Citation needed
+WARNING content/sources/src-official-manga-mondstadt.json
+  Citation needed
+WARNING content/sources/src-perilous-trail.json
+  Citation needed
+WARNING content/sources/src-prologue-archon-quest.json
+  Citation needed
+WARNING content/sources/src-raiden-character-stories.json
+  Citation needed
+WARNING content/sources/src-sangonomiya-chronicles.json
+  Citation needed
+WARNING content/sources/src-seirai-stormchasers.json
+  Citation needed
+WARNING content/sources/src-skyward-weapon-series.json
+  Citation needed
+WARNING content/sources/src-song-of-welkin-moon.json
+  Citation needed
+WARNING content/sources/src-stone-tablet-compilations.json
+  Citation needed
+WARNING content/sources/src-the-stringless.json
+  Citation needed
+WARNING content/sources/src-three-realms-gateway-offering.json
+  Citation needed
+WARNING content/sources/src-through-the-mists.json
+  Citation needed
+WARNING content/sources/src-treasure-lost-treasure-found.json
+  Citation needed
+WARNING content/sources/src-venti-character-stories.json
+  Citation needed
+WARNING content/sources/src-venti-story-quest.json
+  Citation needed
+WARNING content/sources/src-wolfs-gravestone.json
+  Citation needed
+WARNING content/sources/src-xiao-character-stories.json
+  Citation needed
+WARNING content/sources/src-yaksha-guardian-adepti.json
+  Citation needed
+WARNING content/sources/src-zhongli-story-quest-azhdaha.json
+  Citation needed
+WARNING content/sources/src-zhongli-story-quest-havria.json
+  Citation needed
+WARNING content/terms/abyss-order.json
+  Citation needed
+WARNING content/terms/archons.json
+  Citation needed
+WARNING content/terms/celestia.json
+  Citation needed
+WARNING content/terms/celestial-nail.json
+  Citation needed
+WARNING content/terms/descender.json
+  Citation needed
+WARNING content/terms/divine-throne.json
+  Citation needed
+WARNING content/terms/eclipse-dynasty.json
+  Citation needed
+WARNING content/terms/elemental-authority.json
+  Citation needed
+WARNING content/terms/false-sky.json
+  Citation needed
+WARNING content/terms/fatui.json
+  Citation needed
+WARNING content/terms/first-descender.json
+  Citation needed
+WARNING content/terms/five-sinners.json
+  Citation needed
+WARNING content/terms/human-realm.json
+  Citation needed
+WARNING content/terms/khaenriahn-curses.json
+  Citation needed
+WARNING content/terms/khemia.json
+  Citation needed
+WARNING content/terms/ley-lines.json
+  Citation needed
+WARNING content/terms/light-realm.json
+  Citation needed
+WARNING content/terms/primordial-sea.json
+  Citation needed
+WARNING content/terms/the-seven.json
+  Citation needed
+WARNING content/terms/three-moons.json
+  Citation needed
+WARNING content/terms/void-realm.json
+  Citation needed
+WARNING content/characters/albedo.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/characters/amos.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/characters/andrius.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/characters/bosacius.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/characters/chiyo.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/characters/decarabian.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/characters/diluc.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/characters/furina.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/characters/guizhong.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/characters/havria.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/characters/jean.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/characters/kanna-kapatcir.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/characters/king-irmin.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/characters/kitsune-saiguu.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/characters/kukulkan.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/characters/kuutar.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/characters/liloupar.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/characters/marchosius.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/characters/mavuika.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/characters/nameless-bard.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/characters/och-kan.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/characters/orobashi.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/characters/osial.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/characters/remus.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/characters/ruu.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/characters/solovei.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/characters/tsaritsa.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/characters/vanessa.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/characters/xbalanque.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/characters/xiao.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/characters/xiuhcoatl.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/characters/yohualtecuhtin.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/civilizations/ay-khanoum.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/civilizations/guili-assembly.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/civilizations/gurabad.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/civilizations/natlantea.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/civilizations/ochkanatlan.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/civilizations/remuria.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/claims/claim-four-winds-changing-titles.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/claims/claim-guili-arrival-order.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/claims/claim-guizhong-death-cause.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/claims/claim-rex-lapis-staged-death.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/eras/desert-vassal-states-era.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/eras/mondstadt-aristocratic-era.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/events/chasm-cataclysm-battle.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/events/death-of-havria.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/events/death-of-orobashi.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/events/dvalin-stormterror-crisis.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/events/fall-of-guili-assembly.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/events/fall-of-remuria.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/events/fontaine-prophecy-resolution.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/events/foundation-liyue-harbor.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/events/foundation-modern-mondstadt.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/events/foundation-watatsumi.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/events/nod-krai-cataclysm.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/events/old-mondstadt-rebellion.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/events/osial-modern-return.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/events/rex-lapis-retirement-crisis.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/events/sealing-of-osial.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/events/tsurumi-thunderbird-destruction.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/events/vanessa-rebellion.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/events/xbalanque-defeats-xiuhcoatl.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/factions/four-winds.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/factions/frostmoon-scions.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/factions/gunnhildr-clan.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/factions/knights-of-favonius.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/factions/lawrence-clan.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/factions/lightkeepers.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/factions/sumeru-akademiya.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/factions/yakshas.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/locations/dark-sea.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/locations/guili-plains.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/locations/guyun-stone-forest.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/locations/liyue-harbor.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/locations/mondstadt-city.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/locations/nod-krai.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/locations/old-mondstadt.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/locations/seirai-island.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/locations/tsurumi-island.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/locations/watatsumi-island.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/relationships/deshret-nabu-cooperation.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/relationships/deshret-rukkhadevata-cooperation.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/relationships/guizhong-morax-alliance.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/relationships/morax-osial-conflict.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/relationships/rukkhadevata-nabu-cooperation.json
+  Review recommended: a related source, claim or dependency is newer than last review
+WARNING content/relationships/venti-nameless-bard-appearance.json
+  Review recommended: a related source, claim or dependency is newer than last review
+
+342 records · 0 errors · 320 warnings

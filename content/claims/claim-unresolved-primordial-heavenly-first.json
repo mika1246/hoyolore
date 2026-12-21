@@ -42,5 +42,6 @@
     "ru": "Точное соотношение этих имён остаётся неустановленным. Пересечения в терминологии рассказчиков недостаточно для объединения записей."
   },
   "introducedInVersion": "v-research-pack-1",
-  "status": "disputed"
+  "status": "disputed",
+  "encyclopediaId": "teyvat"
 }

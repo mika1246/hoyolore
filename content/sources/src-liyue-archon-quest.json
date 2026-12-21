@@ -1,0 +1,73 @@
+{
+  "id": "src-liyue-archon-quest",
+  "kind": "source",
+  "encyclopediaId": "teyvat",
+  "name": {
+    "en": "Liyue Archon Quest",
+    "ru": "Задания Архонтов Ли Юэ"
+  },
+  "description": {
+    "en": "Primary material named by the regional research pack. Exact passage and applicability must be checked before treating linked claims as verified.",
+    "ru": "Первоисточник, названный в региональном исследовании. Точный фрагмент и применимость нужно проверить до подтверждения связанных утверждений."
+  },
+  "alternativeNames": [],
+  "sources": [],
+  "demo": false,
+  "citationNeeded": true,
+  "evidenceStatus": "strongly-implied",
+  "relatedEntities": [],
+  "createdInVersion": "v-regional-pack-1",
+  "lastModifiedInVersion": "v-regional-pack-1",
+  "lastReviewedInVersion": "v-regional-pack-1",
+  "reviewStatus": "needs-review",
+  "provenance": {
+    "pack": "teyvat_regions_lore_pack.md",
+    "sections": [
+      "2.15"
+    ],
+    "verification": "pack-only",
+    "localization": "editorial-translation",
+    "notes": {
+      "en": "Research-pack summary; not independently checked against primary game text. Russian text is an editorial translation; official localization and exact source locators require review.",
+      "ru": "Сводка исследовательского пакета без независимой сверки с игровым текстом. Русский текст — редакторский перевод; официальная локализация и точные фрагменты источников требуют проверки."
+    }
+  },
+  "sourceType": "Archon Quest collection",
+  "gameVersion": "v-source-undated",
+  "introducedInVersion": "v-regional-pack-1",
+  "notes": {
+    "en": "Research-pack summary; not independently checked against primary game text. Russian text is an editorial translation; official localization and exact source locators require review.",
+    "ru": "Сводка исследовательского пакета без независимой сверки с игровым текстом. Русский текст — редакторский перевод; официальная локализация и точные фрагменты источников требуют проверки."
+  },
+  "mentions": [
+    {
+      "type": "character",
+      "id": "osial"
+    },
+    {
+      "type": "location",
+      "id": "guyun-stone-forest"
+    },
+    {
+      "type": "event",
+      "id": "sealing-of-osial"
+    },
+    {
+      "type": "event",
+      "id": "osial-modern-return"
+    },
+    {
+      "type": "event",
+      "id": "rex-lapis-retirement-crisis"
+    },
+    {
+      "type": "claim",
+      "id": "claim-rex-lapis-staged-death"
+    },
+    {
+      "type": "relationship",
+      "id": "morax-osial-conflict"
+    }
+  ],
+  "processingStatus": "unprocessed"
+}

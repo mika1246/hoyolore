@@ -1,0 +1,75 @@
+{
+  "id": "venti-nameless-bard-appearance",
+  "kind": "relationship",
+  "encyclopediaId": "teyvat",
+  "name": {
+    "en": "Appearance adopted in memory of the bard",
+    "ru": "Облик принят в память о барде"
+  },
+  "description": {
+    "en": "Appearance adopted in memory of the bard",
+    "ru": "Облик принят в память о барде"
+  },
+  "alternativeNames": [],
+  "sources": [
+    "src-venti-story-quest"
+  ],
+  "demo": false,
+  "citationNeeded": true,
+  "evidenceStatus": "strongly-implied",
+  "relatedEntities": [],
+  "createdInVersion": "v-regional-pack-1",
+  "lastModifiedInVersion": "v-regional-pack-1",
+  "lastReviewedInVersion": "v-regional-pack-1",
+  "reviewStatus": "needs-review",
+  "provenance": {
+    "pack": "teyvat_regions_lore_pack.md",
+    "sections": [
+      "1.4"
+    ],
+    "verification": "pack-only",
+    "localization": "editorial-translation",
+    "notes": {
+      "en": "Research-pack summary; not independently checked against primary game text. Russian text is an editorial translation; official localization and exact source locators require review.",
+      "ru": "Сводка исследовательского пакета без независимой сверки с игровым текстом. Русский текст — редакторский перевод; официальная локализация и точные фрагменты источников требуют проверки."
+    }
+  },
+  "sourceEntity": {
+    "type": "character",
+    "id": "venti"
+  },
+  "targetEntity": {
+    "type": "character",
+    "id": "nameless-bard"
+  },
+  "relationshipType": {
+    "en": "Appearance adopted in memory of the bard",
+    "ru": "Облик принят в память о барде"
+  },
+  "introducedInVersion": "v-regional-pack-1",
+  "category": "historical",
+  "categoryLabel": {
+    "en": "Historical associations",
+    "ru": "Исторические связи"
+  },
+  "typeId": "commemorative-appearance",
+  "direction": "directed",
+  "relationshipStatus": "unknown",
+  "periodIds": [],
+  "relatedEventIds": [],
+  "citations": [
+    {
+      "sourceId": "src-venti-story-quest",
+      "role": "context"
+    }
+  ],
+  "contextualNotes": {
+    "en": "Existing evidence classification is preserved. Source passages and relationship duration require review unless explicitly documented.",
+    "ru": "Существующая оценка доказательств сохранена. Фрагменты источников и длительность связи требуют проверки, если они явно не установлены."
+  },
+  "inverseRelationshipType": {
+    "en": "Appearance commemorated by",
+    "ru": "Облик увековечен"
+  },
+  "inverseTypeId": "inverse-commemorative-appearance"
+}

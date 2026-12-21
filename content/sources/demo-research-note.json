@@ -40,5 +40,6 @@
     }
   ],
   "processingStatus": "unprocessed",
-  "introducedInVersion": "demo-2"
+  "introducedInVersion": "demo-2",
+  "encyclopediaId": "teyvat"
 }

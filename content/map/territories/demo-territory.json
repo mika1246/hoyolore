@@ -28,5 +28,6 @@
     "endBP": 200
   },
   "geometryId": "demo-boundary",
-  "geographyConfidence": "speculative"
+  "geographyConfidence": "speculative",
+  "encyclopediaId": "teyvat"
 }

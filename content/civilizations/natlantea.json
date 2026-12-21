@@ -1,0 +1,42 @@
+{
+  "id": "natlantea",
+  "kind": "civilization",
+  "encyclopediaId": "teyvat",
+  "name": {
+    "en": "Natlantea",
+    "ru": "Натлантея"
+  },
+  "description": {
+    "en": "An advanced ancient dragon civilization associated with Xiuhcoatl, Kukulkan, Tollan and dragon technology. Exact versions and records remain unverified.",
+    "ru": "Развитая древняя цивилизация драконов, связанная с Шиукоатлем, Кукулканом, Толланом и технологиями драконов. Точные версии и записи не проверены."
+  },
+  "alternativeNames": [],
+  "sources": [
+    "src-natlan-dragon-history"
+  ],
+  "demo": false,
+  "citationNeeded": true,
+  "evidenceStatus": "strongly-implied",
+  "relatedEntities": [],
+  "createdInVersion": "v-regional-pack-1",
+  "lastModifiedInVersion": "v-regional-pack-1",
+  "lastReviewedInVersion": "v-regional-pack-1",
+  "reviewStatus": "needs-review",
+  "provenance": {
+    "pack": "teyvat_regions_lore_pack.md",
+    "sections": [
+      "6.3"
+    ],
+    "verification": "pack-only",
+    "localization": "editorial-translation",
+    "notes": {
+      "en": "Research-pack summary; not independently checked against primary game text. Russian text is an editorial translation; official localization and exact source locators require review.",
+      "ru": "Сводка исследовательского пакета без независимой сверки с игровым текстом. Русский текст — редакторский перевод; официальная локализация и точные фрагменты источников требуют проверки."
+    }
+  },
+  "region": "natlan",
+  "memberIds": [
+    "xiuhcoatl",
+    "kukulkan"
+  ]
+}

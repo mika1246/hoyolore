@@ -1,0 +1,62 @@
+{
+  "id": "old-mondstadt-rebellion",
+  "kind": "event",
+  "encyclopediaId": "teyvat",
+  "name": {
+    "en": "Rebellion against Decarabian",
+    "ru": "Восстание против Декарабиана"
+  },
+  "description": {
+    "en": "Inhabitants overthrew Decarabian. The nameless bard died, and the wind spirit later became Barbatos. The pack uses approximately 2600 BP as a broad anchor.",
+    "ru": "Жители свергли Декарабиана. Безымянный бард погиб, а дух ветра позднее стал Барбатосом. Пакет использует около 2600 лет назад как общий ориентир."
+  },
+  "alternativeNames": [],
+  "sources": [
+    "src-venti-character-stories",
+    "src-venti-story-quest",
+    "src-amos-bow"
+  ],
+  "demo": false,
+  "citationNeeded": true,
+  "evidenceStatus": "approximate",
+  "relatedEntities": [],
+  "createdInVersion": "v-regional-pack-1",
+  "lastModifiedInVersion": "v-regional-pack-1",
+  "lastReviewedInVersion": "v-regional-pack-1",
+  "reviewStatus": "needs-review",
+  "provenance": {
+    "pack": "teyvat_regions_lore_pack.md",
+    "sections": [
+      "1.4"
+    ],
+    "verification": "pack-only",
+    "localization": "editorial-translation",
+    "notes": {
+      "en": "Research-pack summary; not independently checked against primary game text. Russian text is an editorial translation; official localization and exact source locators require review.",
+      "ru": "Сводка исследовательского пакета без независимой сверки с игровым текстом. Русский текст — редакторский перевод; официальная локализация и точные фрагменты источников требуют проверки."
+    }
+  },
+  "date": {
+    "type": "approximate",
+    "yearsBeforePresent": 2600
+  },
+  "regions": [
+    "mondstadt"
+  ],
+  "locations": [
+    "old-mondstadt"
+  ],
+  "participants": [
+    "decarabian",
+    "venti",
+    "nameless-bard",
+    "amos"
+  ],
+  "relatedTerms": [],
+  "summary": {
+    "en": "Inhabitants overthrew Decarabian. The nameless bard died, and the wind spirit later became Barbatos. The pack uses approximately 2600 BP as a broad anchor.",
+    "ru": "Жители свергли Декарабиана. Безымянный бард погиб, а дух ветра позднее стал Барбатосом. Пакет использует около 2600 лет назад как общий ориентир."
+  },
+  "eventType": "regional-history",
+  "era": "era-archon-war"
+}

@@ -1,11 +1,12 @@
 'use client';
 import {useContext,useState} from 'react';
 import {useStoredState} from './use-stored-state';
-import {entities,ofKind} from '@/lib/data';
+import {} from '@/lib/data';
+import {useCollection} from './collection';
 import {patchImpact,citationAudit} from '@/lib/knowledge';
 import type {Entity} from '@/lib/schema';
 import {Language,useText,Label,EntityLink} from './core';
-export function Maintenance(){const t=useText(),l=useContext(Language),versions=ofKind('version').sort((a,b)=>b.order-a.order),[version,setVersion]=useState(versions[0]?.id??''),[filter,setFilter]=useState('all'),[reviewed,setReviewed]=useStoredState<Record<string,string>>('teyvat-reviews',{}),[processed,setProcessed]=useStoredState<Record<string,string>>('teyvat-processing',{}),[started,setStarted]=useState(false);
+export function Maintenance(){const {entities,ofKind}=useCollection();const t=useText(),l=useContext(Language),versions=ofKind('version').sort((a,b)=>b.order-a.order),[version,setVersion]=useState(versions[0]?.id??''),[filter,setFilter]=useState('all'),[reviewed,setReviewed]=useStoredState<Record<string,string>>('teyvat-reviews',{}),[processed,setProcessed]=useStoredState<Record<string,string>>('teyvat-processing',{}),[started,setStarted]=useState(false);
  const records=entities.map(e=>({...e,...(reviewed[e.id]?{lastReviewedInVersion:reviewed[e.id],reviewStatus:'current' as const}:{}),...(e.kind==='source'&&processed[e.id]?{processingStatus:processed[e.id]}:{})})) as Entity[];
  const report=patchImpact(records,version),audit=citationAudit(records),needs=new Set(report.review.map(e=>e.id));const complete=versions.find(v=>records.filter(e=>e.kind==='source'&&e.introducedInVersion===v.id).length>0&&records.filter(e=>e.kind==='source'&&e.introducedInVersion===v.id).every(e=>e.kind==='source'&&e.processingStatus==='processed')&&patchImpact(records,v.id).review.length===0);
  const shown=(filter==='missing'?audit.map(i=>i.entity):filter==='changed'?report.changed:filter==='superseded'?records.filter(e=>e.kind==='claim'&&e.status==='superseded'):filter==='disputed'?records.filter(e=>e.evidenceStatus==='disputed'||e.kind==='claim'&&e.status==='disputed'):filter==='review'?report.review:report.affected).filter((e,i,a)=>a.findIndex(x=>x.id===e.id)===i);

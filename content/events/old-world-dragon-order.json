@@ -60,5 +60,6 @@
     "en": "The Seven Sovereigns ruled the elemental world before the later heavenly order. The pack places Nibelung and the ancient lunar order in this pre-human historical context, without a BP date.",
     "ru": "Семь Владык правили элементальным миром до позднейшего небесного порядка. Пакет относит Нибелунга и древний лунный порядок к этому дочеловеческому контексту, не задавая дату BP."
   },
-  "eventType": "historical"
+  "eventType": "historical",
+  "encyclopediaId": "teyvat"
 }

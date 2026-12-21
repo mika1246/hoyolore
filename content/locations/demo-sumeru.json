@@ -30,5 +30,6 @@
     "startBP": 900,
     "endBP": 0
   },
-  "historicalStatus": "unknown"
+  "historicalStatus": "unknown",
+  "encyclopediaId": "teyvat"
 }

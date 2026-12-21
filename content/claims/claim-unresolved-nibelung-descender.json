@@ -44,5 +44,6 @@
     "ru": "Пакет не устанавливает статус Нибелунга среди Сошедших и его номер. Нельзя утверждать простое объяснение порядком прибытия."
   },
   "introducedInVersion": "v-research-pack-1",
-  "status": "disputed"
+  "status": "disputed",
+  "encyclopediaId": "teyvat"
 }

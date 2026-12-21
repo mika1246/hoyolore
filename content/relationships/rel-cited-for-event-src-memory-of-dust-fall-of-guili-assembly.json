@@ -1,0 +1,93 @@
+{
+  "id": "rel-cited-for-event-src-memory-of-dust-fall-of-guili-assembly",
+  "kind": "relationship",
+  "encyclopediaId": "teyvat",
+  "name": {
+    "en": "Cited in the archive for",
+    "ru": "Указан в архиве как источник для"
+  },
+  "relationshipType": {
+    "en": "Cited in the archive for",
+    "ru": "Указан в архиве как источник для"
+  },
+  "description": {
+    "en": "Memory of Dust → Fall of the Guili Assembly: Cited in the archive for.",
+    "ru": "Память о пыли → Падение Собрания Гуйли: Указан в архиве как источник для."
+  },
+  "alternativeNames": [],
+  "sources": [
+    "src-stone-tablet-compilations",
+    "src-treasure-lost-treasure-found",
+    "src-memory-of-dust"
+  ],
+  "demo": false,
+  "citationNeeded": true,
+  "evidenceStatus": "approximate",
+  "reviewStatus": "needs-review",
+  "relatedEntities": [],
+  "createdInVersion": "v-regional-pack-1",
+  "lastModifiedInVersion": "v-regional-pack-1",
+  "lastReviewedInVersion": "v-regional-pack-1",
+  "introducedInVersion": "v-regional-pack-1",
+  "sourceEntity": {
+    "id": "src-memory-of-dust",
+    "type": "source"
+  },
+  "targetEntity": {
+    "id": "fall-of-guili-assembly",
+    "type": "event"
+  },
+  "category": "evidence",
+  "categoryLabel": {
+    "en": "Sources & accounts",
+    "ru": "Источники и свидетельства"
+  },
+  "typeId": "cited-for-event",
+  "direction": "directed",
+  "inverseTypeId": "cites-source",
+  "inverseRelationshipType": {
+    "en": "Cites source",
+    "ru": "Ссылается на источник"
+  },
+  "relationshipStatus": "unknown",
+  "periodIds": [
+    "era-archon-war"
+  ],
+  "relatedEventIds": [
+    "fall-of-guili-assembly"
+  ],
+  "citations": [
+    {
+      "sourceId": "src-stone-tablet-compilations",
+      "role": "context"
+    },
+    {
+      "sourceId": "src-treasure-lost-treasure-found",
+      "role": "context"
+    },
+    {
+      "sourceId": "src-memory-of-dust",
+      "role": "context"
+    }
+  ],
+  "contextualNotes": {
+    "en": "Materialized from the existing fall-of-guili-assembly.sources field. This is a documented archive association, pending primary-source review; no duration or stronger certainty is inferred.",
+    "ru": "Выделено из существующего поля fall-of-guili-assembly.sources. Это зафиксированная связь архива, ожидающая сверки с первоисточником; длительность и более высокая уверенность не выводятся."
+  },
+  "derivation": {
+    "recordId": "fall-of-guili-assembly",
+    "field": "sources"
+  },
+  "provenance": {
+    "pack": "teyvat_regions_lore_pack.md",
+    "sections": [
+      "2.5"
+    ],
+    "verification": "pack-only",
+    "localization": "editorial-translation",
+    "notes": {
+      "en": "Research-pack summary; not independently checked against primary game text. Russian text is an editorial translation; official localization and exact source locators require review.",
+      "ru": "Сводка исследовательского пакета без независимой сверки с игровым текстом. Русский текст — редакторский перевод; официальная локализация и точные фрагменты источников требуют проверки."
+    }
+  }
+}
